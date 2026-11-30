@@ -2,6 +2,8 @@
 
 Hungerland, W.-F. (2026). *The defeated enemy: Unemployment and the politics of labour-market retrenchment in Germany and the OECD, 1968–2026.* Working paper.
 
+Archived on Zenodo: [https://doi.org/10.5281/zenodo.24695079](https://doi.org/10.5281/zenodo.24695079) (all versions).
+
 This repository contains the legislative coding, all derived series used in the paper, the analysis and plotting scripts, and the LaTeX source. Raw third-party data are not redistributed; section 2 lists where to obtain them.
 
 ## 1. What is in the repository
