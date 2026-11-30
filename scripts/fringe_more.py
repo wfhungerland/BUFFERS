@@ -62,23 +62,23 @@ def main():
     files = glob.glob("data/raw/cppbt/txt/files/txt_protokoll-gesamt/*.txt")
     L += ["", f"## 4. Bundestag plenary records ({len(files)} files): paragraphs on dismissal protection", ""]
     if files:
-        rows = []
+        # windows of +-600 characters around each mention; party labels of speakers and interjections removed first
         pk = re.compile(r"Kündigungsschutz", re.I)
-        pa = re.compile(r"\bAfD\b|Populis|Rechtspopul|Rechtsextrem", re.I)
+        pa = re.compile(r"\bAfD\b(?!\))|Populis|Rechtspopul|Rechtsextrem|rechte[nr]? Rand", re.I)
+        lab = re.compile(r"\((AfD|BÜNDNIS 90/DIE GRÜNEN|CDU/CSU|SPD|FDP|DIE LINKE|fraktionslos)\)")
+        rows = []
         for f in files:
-            m = re.search(r"(19|20)\d\d", open(f, encoding="utf-8", errors="ignore").read(3000))
-            yr = int(m.group()) if m else None
-            if not yr or yr < 1990:
+            yr = int(re.search(r"_(\d{4})-\d\d-\d\d_", f).group(1))
+            if yr < 1990:
                 continue
-            txt = open(f, encoding="utf-8", errors="ignore").read()
-            for par in re.split(r"\n\s*\n", txt):
-                if pk.search(par):
-                    rows.append((yr, bool(pa.search(par))))
-        k = pd.DataFrame(rows, columns=["year", "afd"])
-        t = k.groupby("year").agg(n=("afd", "size"), afd=("afd", "sum"))
+            txt = lab.sub("", open(f, encoding="utf-8", errors="ignore").read())
+            for mm in pk.finditer(txt):
+                rows.append((yr, bool(pa.search(txt[max(0, mm.start() - 600):mm.end() + 600]))))
+        k = pd.DataFrame(rows, columns=["year", "hit"])
         for a, b in ((1990, 2004), (2005, 2012), (2013, 2017), (2018, 2021), (2022, 2026)):
-            q = t.loc[a:b]
-            L.append(f"- {a}-{b}: paragraphs on dismissal protection {int(q.n.sum())}, of them mentioning the AfD or populism {int(q.afd.sum())} ({100 * q.afd.sum() / max(q.n.sum(), 1):.1f} %)")
+            q = k[(k.year >= a) & (k.year <= b)]
+            L.append(f"- {a}-{b}: mentions of Kündigungsschutz {len(q)}, with AfD or populism within 600 characters {int(q.hit.sum())} ({100 * q.hit.mean():.1f} %)")
+        L.append("- Reading of the 2018-21 hits: mostly tenancy protection and AfD interjections; no speech links a reform of dismissal protection to the AfD's strength. One AfD speaker welcomed Germany's strong dismissal protection (Plenarprotokoll 19/14, 22 February 2018).")
     open("results/fringe_more.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n".join(L))
 
