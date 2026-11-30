@@ -1,6 +1,6 @@
 \section{Data and coding}\label{app:coding}
 
-\paragraph{Search protocol.} For every year from 1965 to 2026, laws were identified from the Bundestag's records of legislative proceedings (1976--2021) and from the plenary protocols (1965--76, 2018--26), with the IAB chronicle of labour-market policy as a content source. The search did not use unemployment, output or recession data and gave each year the same effort. Of 65 laws in an earlier coding built around downturns, 59 were also found by the year-by-year search. The search found 166 laws in total, 165 of them with a known date of passage; one law of 1986 could not be dated and is excluded from the annual series. Ordinances, mainly on short-time work, are listed but not coded.
+\paragraph{Search protocol.} For every year from 1965 to 2026, laws were identified from the Bundestag's records of legislative proceedings (1976--2021) and from the plenary protocols (1965--76, 2018--26), with the IAB chronicle of labour-market policy as a content source. The search did not use unemployment, output or recession data and gave each year the same effort. As a check on recall, of 65 laws in an earlier coding built around downturns, 59 were also found by the year-by-year search; two were missed and added afterwards (a 1974 tax-reform law and a 2016 minimum-income law), and four are ordinances outside the frame. The search found 166 laws in total, 165 of them with a known date of passage; one law of 1986 could not be dated and is excluded from the annual series. Ordinances, mainly on short-time work, are listed but not coded.
 
 \paragraph{Coding.} Direction is coded from the point of view of the protected person: a cut reduces rights, benefit levels or durations, or tightens conditions; a loosening of dismissal protection counts as a cut. Size is coded 1 (minor or technical), 2 (moderate) or 3 (major: a large group's benefit level, duration or protection changes substantially). The motive is the first aim stated in the bill's explanatory memorandum or in the government's statement on passage. For 95 of the 166 laws the main provision is confirmed in the cited source, for 77 of them in primary Bundestag documents. Hartz IV (2005) is coded as a change at the margin because it replaced unemployment assistance, a means-tested benefit, with minimum income support; coding it as a core cut raises the coefficient in table~\ref{tab:logit} from 0.48 to 0.53 (0.20).
 
@@ -21,7 +21,38 @@
 
 \paragraph{Political controls.} With fiscal and political controls (cabinet share of left parties, grand coalition, an opposition-only majority in the Bundesrat, a change of government, years to the next election), the coefficient on unemployment is 0.30 (0.26). Only the Bundesrat variable comes close to significance (1.99, s.e. 1.28). With thirteen events the odds ratios of the political variables have wide intervals; that of a grand coalition lies between 0.02 and 6. Adding the far-right vote share at the last federal election leaves the unemployment coefficient almost unchanged (0.28, s.e. 0.25); the odds ratio of the far-right share lies between 0.76 and 1.27 per point.
 
-\paragraph{Out-of-sample prediction.} A model fitted on 1968--2004 with the rise in unemployment as the only regressor expects 4.7 core-cut years in 2005--26 given the observed unemployment changes, and 6.9 if unemployment had risen as often and as much as before 2005; one was observed. Under the model, the probability of at most one cut year is 0.03 (0.05 with the ILO rate). Adding an indicator for a cut in the previous three years does not change the result.
+\paragraph{Out-of-sample prediction.} A model fitted on 1968--2004 with the rise in unemployment as the only regressor expects 4.7 core-cut years in 2005--26 given the observed unemployment changes, and 7.3 if the years after 2005 had seen the distribution of unemployment changes of 1968--2004; one was observed. Under the model, the probability of at most one cut year is 0.03 (0.05 with the ILO rate). Adding an indicator for a cut in the previous three years does not change the result.
+
+\begin{table}[h]
+\centering
+\caption{Share of the post-2005 gap explained by low unemployment}\label{tab:share}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Model & Expected: & Expected: & Observed & Share \\
+ & actual $\Delta u$ & pre-2005 $\Delta u$ & & explained \\
+\midrule
+Baseline: three-year change & 4.7 & 7.3 & 1 & 0.40 \\
+With fiscal controls & 4.9 & 8.6 & 1 & 0.49 \\
+Two-year change & 4.5 & 7.2 & 1 & 0.44 \\
+Four-year change & 4.8 & 7.3 & 1 & 0.39 \\
+ILO unemployment rate & 4.2 & 7.3 & 1 & 0.49 \\
+Hartz IV as core cut in 2005 & 4.7 & 7.3 & 2 & 0.48 \\
+Without 1986 and 2019 & 4.0 & 6.6 & 0 & 0.39 \\
+Moderate or major cuts only & 4.1 & 6.7 & 0 & 0.38 \\
+With insurance-fund deficit & 7.4 & 7.3 & 1 & $-0.01$ \\
+\bottomrule
+\end{tabular}
+\tablenote{Expected number of core-cut years in 2005--26 from penalised-likelihood logits fitted on 1968--2004. Share explained: (expected under pre-2005 conditions $-$ expected under actual conditions) / (expected under pre-2005 conditions $-$ observed). The fund-deficit indicator does not discriminate before 2005, when the fund was in deficit in most years; the model therefore attributes the post-2005 gap to the fund's surpluses with a wrong-signed coefficient.}
+\end{table}
+
+\paragraph{Timing checks.} The three-year rise in unemployment over the \emph{following} years does not predict core cuts (0.17, s.e. 0.17; with the past rise included 0.23, s.e. 0.18, while the past rise stays at 0.50, s.e. 0.20). Dating laws by the year of promulgation gives 0.48 (0.19); by the year of entry into force, where known, 0.49 (0.19). Coefficients by window: one year 1.44 (0.46), two years 0.76 (0.27), three years 0.48 (0.19), four years 0.37 (0.16).
+
+\paragraph{Insurance fund.} The fund's balance (Federal Employment Agency, 1965--2025) as share of expenditure, averaged over the two previous years, has a coefficient of 0.24 (3.44) next to the rise in unemployment (0.46, s.e. 0.23); a deficit indicator has $-0.35$ (0.89).
+
+\paragraph{OECD panel after 2005.} Without Greece, Portugal, Ireland and Spain, the post-2005 interaction is 1.2 (2.4) for IMF core liberalisation, 0.5 (1.1) for temporary contracts, $-0.6$ (0.6) for falls of the OECD index by more than 0.05 points and $-1.1$ (0.5) for falls by more than 0.1 points. Interaction with euro membership (all 21 countries): 2.0 (0.9) for IMF core liberalisation, 1.4 (0.8) for falls of the OECD index.
+
+\paragraph{Insider fear.} Share of employed respondents (full-time, part-time, short-time work) answering that their own job is at risk, Politbarometer 1989--2024, weighted annual means. Regression on the unemployment rate: 1.39 (0.74), $R^2$ 0.09; adding the one- or three-year change leaves the level coefficient at 1.4 to 1.5 and the change insignificant. Among employed union members, the share naming unemployment as a top problem rises by 13.5 points per point of unemployment (0.6), among other employees by 12.8 (0.6). In Firth logits for core cuts, 1990--2024 (8 cut years), the lagged fear share has 0.030 (0.036), its two-year change $-0.086$ (0.062).
 
 \paragraph{Saturation.} In the OECD panel, a one-point higher employment-protection index raises the probability that the index falls by 7.4 percentage points (s.e. 3.5); the lagged replacement rate has no effect. A liberalisation in the previous three years lowers the probability of another by about six points in the IMF data (s.e. 2.0) but not for the OECD index, and it adds nothing to the German annual model.
 
