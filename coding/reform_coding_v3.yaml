@@ -1453,6 +1453,7 @@ items:
   found_via_v2_check: false
   frame_ref: GESTA 120249
 - id: v3-1993-03
+  note_crosscheck: 'Benefit-rate cut 68/63 -> 67/60 % confirmed in BT-Drs. 12/5902 (Beschlussempfehlung, see coding/reform_coding_v2.yaml item E4-03).'
   law:
     official: Erstes Gesetz zur Umsetzung des Spar-
     Konsolidierungs- und Wachstumsprogramms: null
@@ -4362,6 +4363,11 @@ items:
   found_via_v2_check: false
   frame_ref: btp 21108
 pending:
+- law: Arbeitsrechtspaket (cabinet bill)
+  status: adopted by the federal cabinet on 18 Nov 2026 (BMAS press release, user-supplied PDF, checked in results/pruefung_belege.md); not passed by the Bundestag
+  area: a, f
+  what: Termination against severance (Aufloesung gegen Abfindung) for earners above 1.75 times the pension contribution ceiling (about 177,000 euros at the 2026 ceiling of 101,400 euros); fixed-term contracts without objective reason extended for hires until end-2030.
+  confirmed: true
 - law: Gesetz zur Modernisierung und Digitalisierung der Arbeitsförderung (government bill)
   status: first reading in the Bundestag 25 Sept 2026 (PlPr 21/97); no second/third reading found in protocols up to the last session downloaded (21/111)
   area: h (by title)
