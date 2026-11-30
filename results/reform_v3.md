@@ -1,11 +1,11 @@
 # Reform analysis on the systematic coding v3
 
-Items: 165; by target and direction:
+Items: 167; by target and direction:
 
 | Target | cut | deregulation | expansion | mixed | re-regulation |
 |---|---|---|---|---|---|
 | core | 13 | 5 | 22 | 6 | 5 |
-| margin | 16 | 7 | 26 | 12 | 14 |
+| margin | 17 | 7 | 27 | 12 | 14 |
 | other | 0 | 0 | 1 | 3 | 10 |
 | pension | 14 | 0 | 10 | 1 | 0 |
 
@@ -51,7 +51,7 @@ Stated motives of core cuts: jobs/employment 8; budget/consolidation 6; other 4.
 | Core cut, size ≥ 2 | +0.60 (0.22) | +0.36 (0.24) | 11 of 59 |
 | Core cut, size 3 | +0.78 (0.28) | +0.51 (0.30) | 7 of 59 |
 | Core expansion | -0.18 (0.18) | -0.12 (0.25) | 15 of 59 |
-| Margin cut | +0.10 (0.16) | -0.01 (0.21) | 15 of 59 |
+| Margin cut | +0.06 (0.16) | -0.07 (0.21) | 16 of 59 |
 | Margin deregulation | +0.09 (0.22) | +0.10 (0.32) | 6 of 59 |
 | Pension cut | +0.01 (0.18) | -0.12 (0.24) | 12 of 59 |
 | Core cut (coder 2 direction, coder 2 target) | +0.48 (0.19) | +0.26 (0.23) | 13 of 59 |

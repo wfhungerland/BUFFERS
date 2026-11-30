@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this coding or code, please cite it as below."
+title: "The defeated enemy: replication package"
+authors:
+  - family-names: Hungerland
+    given-names: Wolf-Fabian
+type: dataset
+license: CC-BY-4.0
+date-released: 2026-12-01
+repository-code: "https://github.com/wfhungerland/BUFFERS"

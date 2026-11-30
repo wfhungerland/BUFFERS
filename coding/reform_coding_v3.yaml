@@ -1296,6 +1296,33 @@ items:
   in_v2: true
   found_via_v2_check: false
   frame_ref: GESTA 110190
+- id: v3-1989-03
+  law:
+    official: Gesetz zur Anpassung von Eingliederungsleistungen für Aussiedler und Übersiedler
+    short: Eingliederungsanpassungsgesetz (EinglAnpG) 1989
+  bundestag_passed: '1989-11-16'
+  bgbl: not seen (in force 1 January 1990)
+  in_force: 1990-01-01 (IAB chronicle)
+  area: h
+  what: Replaced unemployment benefit, training allowance and transition allowance for ethnic German resettlers and GDR migrants with a flat-rate integration allowance (Eingliederungsgeld) of 63 % of a notional net wage at 70 % of the reference value, for up to twelve months.
+  direction: cut
+  size: 2
+  motive_stated:
+    category: other
+    quote: Insbesondere bedarf es einer spezifischen Regelung der Arbeitsförderung, die die besondere Lage der Aussiedler und Übersiedler in der ersten Zeit nach ihrem Eintreffen berücksichtigt und ihre Eingliederung in das Arbeitsleben beschleunigt
+    drs: BT-Drs. 11/5110
+  source_text: 'PlPr 11/176 (16.11.1989): third reading, "gegen die Stimmen der GRÜNEN angenommen". Drs. 11/5110 A/B. IAB chronicle 1969-93 lists it under 1990.'
+  source_url:
+  - https://dserver.bundestag.de/btp/11/11176.pdf
+  - https://dserver.bundestag.de/btd/11/051/1105110.pdf
+  - https://doku.iab.de/chronik/31/1993_06_20_31_Diew.pdf
+  source_type: primary
+  confirmed: true
+  note: Missed by the sweep; found in the recall check against the IAB chronicle (Dec 2026). Coded as margin because the benefit replaced entitlements of newcomers without German insurance records; a core coding (area b) is defensible and would add a core cut in 1989, a year of falling unemployment.
+  in_v2: false
+  found_via_v2_check: false
+  found_via_iab_check: true
+  frame_ref: IAB chronicle 1990
 - id: v3-1990-01
   law:
     official: Gesetz über die Verlängerung von befristeten Dienst- und Arbeitsverhältnissen mit wissenschaftlichem Personal sowie mit Ärztinnen und Ärzten in der Weiterbildung
@@ -1348,6 +1375,32 @@ items:
   in_v2: false
   found_via_v2_check: false
   frame_ref: GESTA 120009
+- id: v3-1991-02
+  law:
+    official: Gesetz zur Aufhebung des Gesetzes über die Errichtung und das Verfahren der Schiedsstellen für Arbeitsrecht und zur Änderung des Arbeitsförderungsgesetzes
+    short: Schiedsstellen-Aufhebungsgesetz 1991 (AFG part)
+  bundestag_passed: '1991-12'
+  bgbl: BGBl. I 1991 S. 2321 (law of 20 December 1991)
+  in_force: not seen
+  area: h
+  what: Introduced a partial training allowance (Teilunterhaltsgeld) for participants combining part-time job-creation measures with part-time further training.
+  direction: expansion
+  size: 1
+  motive_stated:
+    category: other
+    quote: Gleichzeitig soll die Verknüpfung von Arbeitsbeschaffungs- und Bildungsmaßnahmen durch eine Änderung des Arbeitsförderungsgesetzes erleichtert werden.
+    drs: BT-Drs. 12/1483
+  source_text: Drs. 12/1483 A/B (6.11.1991); BGBl. I 1991 S. 2321. Day of the final reading not seen.
+  source_url:
+  - https://dserver.bundestag.de/btd/12/014/1201483.pdf
+  - https://www.gesetze-im-internet.de/arschiedsgaufhg/BJNR023210991.html
+  source_type: primary
+  confirmed: false
+  note: Missed by the sweep; found in the recall check against the IAB chronicle (Dec 2026). Month of passage inferred from the bill and promulgation dates.
+  in_v2: false
+  found_via_v2_check: false
+  found_via_iab_check: true
+  frame_ref: IAB chronicle 1992
 - id: v3-1992-01
   law:
     official: Gesetz zur Verlängerung der Kündigungsmöglichkeiten in der öffentlichen Verwaltung nach dem Einigungsvertrag

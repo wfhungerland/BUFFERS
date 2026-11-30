@@ -1,26 +1,12 @@
-# BUFFERS: „Lost in Transmission“
+# The defeated enemy
 
-Essay über drei Puffer (Demografie, sektorale Konzentration, Sozialstaat), die Deutschlands gesamtwirtschaftliche Schwäche von den Haushalten entkoppeln und den Weg von der Rezession zur Reform schwächen.
+Working paper: *The defeated enemy: Unemployment and the politics of labour-market retrenchment in Germany and the OECD, 1968–2026* (Wolf-Fabian Hungerland, 2026). Written in a personal capacity.
 
-Privates Repo. Keine Workflows.
+- Paper (PDF): `manuscript/submission/Hungerland (2026) The defeated enemy (working paper).pdf`
+- LaTeX source: `latex/`
+- Replication: see [REPLICATION.md](REPLICATION.md); run `bash run_all.sh`.
+- Legislative coding: `coding/reform_coding_v3.yaml` (168 laws, 1965–2026) with protocol.
 
-## Aufbau
+Earlier essay drafts ("Lost in Transmission") are in `manuscript/` and `inventory/`.
 
-- `manuscript/lost_in_transmission_v3_pw.md`: aktuelle Einreichfassung (v3), erzeugt mit `scripts/to_pw_style.py` aus `manuscript/lost_in_transmission_v3_harvard.md`.
-- `manuscript/lost_in_transmission_pw.md`: vorige Einreichfassung (v2) im Hausstil von Phenomenal World (Fußnoten, Links); erzeugt mit `scripts/to_pw_style.py` aus `manuscript/lost_in_transmission_v2_harvard.md`.
-- `manuscript/lost_in_transmission_v2_technical.md`: technische Fassung (Harvard, für Fachzeitschriften).
-- `manuscript/lost_in_transmission.md`: alte Arbeitsfassung (Juli 2026).
-- `inventory/versions.md`: Vergleich der Fassungen und Widersprüche.
-- `inventory/claims.csv`: jede Zahlenaussage mit Quelle und Prüfstatus.
-- `scripts/`: Code. `extract_claims.py` erneuert die Liste der Zahlenaussagen aus der Arbeitsfassung.
-- `figures/`: Grafiken (folgen).
-- `data/`: Rohdaten werden nicht eingecheckt (Lizenz Global Macro Database: CC BY-NC-SA).
-
-## Arbeitsplan
-
-1. Inventur und Arbeitsfassung (erledigt).
-2. Zielmedium wählen, Länge und Form anpassen.
-3. Zahlen auf Herbst 2026 bringen.
-4. Okun-Grafik je Rezession, DEU gegen USA, FRA, ITA, GBR, reproduzierbar.
-5. Alle Zahlen und Quellen prüfen, Literaturverzeichnis bereinigen.
-6. Einreichfassung und Mailentwurf (nicht senden).
+Raw third-party data are not tracked (`data/` is ignored). The Politbarometer microdata (GESIS ZA2391) must be obtained from GESIS.
