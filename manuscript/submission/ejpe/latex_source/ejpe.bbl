@@ -1,4 +1,4 @@
-\begin{thebibliography}{48}
+\begin{thebibliography}{51}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -227,9 +227,16 @@
   2023; Institut f{\"u}r Demoskopie Allensbach, FAZ-Monatsbericht September
   2023, table A11,
   \url{https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_Sept2023_Halbzeitbilanz.pdf}}.
+%Type = Misc
+\bibitem[{{OECD}(2026a)}]{oecdvac2026}
+\bibinfo{author}{{OECD}}, \bibinfo{year}{2026}a.
+\newblock \bibinfo{title}{Infra-annual registered unemployment and job
+  vacancies (dsd\_olab@df\_oialab\_indic)}.
+\newblock \bibinfo{howpublished}{OECD Data Explorer, accessed 30 November
+  2026}.
 %Type = Techreport
-\bibitem[{{OECD}(2026)}]{oecd2026}
-\bibinfo{author}{{OECD}}, \bibinfo{year}{2026}.
+\bibitem[{{OECD}(2026b)}]{oecd2026}
+\bibinfo{author}{{OECD}}, \bibinfo{year}{2026}b.
 \newblock \bibinfo{title}{{OECD} Economic Outlook 119}.
 \newblock \bibinfo{type}{Technical Report}. OECD. \bibinfo{address}{Paris}.
 %Type = Misc
@@ -268,6 +275,14 @@
 \newblock \bibinfo{journal}{Review of World Economics} \bibinfo{volume}{146},
   \bibinfo{pages}{545--571}.
 %Type = Article
+\bibitem[{Rathgeb and Busemeyer(2022)}]{rathgeb2022}
+\bibinfo{author}{Rathgeb, P.}, \bibinfo{author}{Busemeyer, M.R.},
+  \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{How to study the populist radical right and the
+  welfare state?}
+\newblock \bibinfo{journal}{West European Politics} \bibinfo{volume}{45},
+  \bibinfo{pages}{1--23}.
+%Type = Article
 \bibitem[{Rodrik(1996)}]{rodrik1996}
 \bibinfo{author}{Rodrik, D.}, \bibinfo{year}{1996}.
 \newblock \bibinfo{title}{Understanding economic policy reform}.
@@ -280,6 +295,14 @@
   politics of welfare}.
 \newblock \bibinfo{journal}{West European Politics} \bibinfo{volume}{23},
   \bibinfo{pages}{11--34}.
+%Type = Article
+\bibitem[{R{\"o}th et~al.(2018)R{\"o}th, Afonso and Spies}]{roeth2018}
+\bibinfo{author}{R{\"o}th, L.}, \bibinfo{author}{Afonso, A.},
+  \bibinfo{author}{Spies, D.C.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{The impact of populist radical right parties on
+  socio-economic policies}.
+\newblock \bibinfo{journal}{European Political Science Review}
+  \bibinfo{volume}{10}, \bibinfo{pages}{325--350}.
 %Type = Book
 \bibitem[{Rueda(2007)}]{rueda2007}
 \bibinfo{author}{Rueda, D.}, \bibinfo{year}{2007}.
