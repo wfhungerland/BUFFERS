@@ -5,7 +5,7 @@
 | Period | Deficit years | Sum of deficits (bn EUR) | Federal money (bn EUR) | Share federal |
 |---|---|---|---|---|
 | 1975-2005 | 25 | 88.0 | 80.1 | 91 % |
-| 2006-2025 | 6 | 76.7 | 30.4 | 40 % |
+| 2006-2025 | 6 | 76.3 | 30.5 | 40 % |
 
 Fund reserve (bn EUR, end of year): 2007 17.857, 2008 16.739, 2009 2.936, 2019 25.8, 2020 5.4
 

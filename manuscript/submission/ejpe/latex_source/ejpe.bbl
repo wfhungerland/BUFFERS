@@ -1,4 +1,4 @@
-\begin{thebibliography}{51}
+\begin{thebibliography}{52}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -47,6 +47,11 @@
 \bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2026}b.
 \newblock \bibinfo{title}{Der arbeitsmarkt im jahr 2025: Jahresr{\"u}ckblick}.
 \newblock \bibinfo{howpublished}{Press release, N{\"u}rnberg, 7 January 2026}.
+%Type = Misc
+\bibitem[{{Bundesagentur f{\"u}r Arbeit}(2026c)}]{ba2026d}
+\bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2026}c.
+\newblock \bibinfo{title}{Gesch{\"a}ftsbericht 2025}.
+\newblock \bibinfo{howpublished}{N{\"u}rnberg}.
 %Type = Misc
 \bibitem[{{Bundesministerium f{\"u}r Arbeit und Soziales}(2026)}]{bmas2026}
 \bibinfo{author}{{Bundesministerium f{\"u}r Arbeit und Soziales}},
@@ -302,7 +307,7 @@
 \newblock \bibinfo{title}{The impact of populist radical right parties on
   socio-economic policies}.
 \newblock \bibinfo{journal}{European Political Science Review}
-  \bibinfo{volume}{10}, \bibinfo{pages}{325--350}.
+  \bibinfo{volume}{10}, \bibinfo{pages}{325--351}.
 %Type = Book
 \bibitem[{Rueda(2007)}]{rueda2007}
 \bibinfo{author}{Rueda, D.}, \bibinfo{year}{2007}.
