@@ -63,7 +63,7 @@ def salience():
     axes[-1].set_xlim(1976, 2027)
     axes[0].set_title("Registered unemployment rate, dependent civilian labour force (%)", loc="left", fontsize=9, color=INK)
     fig.tight_layout(rect=(0, 0.05, 1, 1))
-    fig.text(0.01, 0.005, "Shaded: downturns by the rule of Table 3 (1979-83, 1991-93, 2001-05, 2007-09, 2011-13, 2017-20, 2022-25). Sources: Bundesagentur\n"
+    fig.text(0.01, 0.005, "Shaded: downturns by the rule of Table 4 (1979-83, 1991-93, 2001-05, 2007-09, 2011-13, 2017-20, 2022-25). Sources: Bundesagentur\n"
              "für Arbeit; Forschungsgruppe Wahlen (2026), Politbarometer ZA2391 (from 1986); Fobbe (2026), CPP-BT; own calculation.", fontsize=7, color=INK2)
     save(fig, "fig_salience")
 
@@ -89,7 +89,7 @@ def judgements():
     ax.set_xticks([1980, 1990, 2000, 2010, 2020])
     ax.spines["bottom"].set_bounds(1976, 2025)
     style(ax)
-    fig.text(0, -0.04, "Shaded: downturns by the rule of Table 3. Labels: own / country net balance in selected years; 1978 own value missing.\nSource: Forschungsgruppe Wahlen (2026), "
+    fig.text(0, -0.04, "Shaded: downturns by the rule of Table 4. Labels: own / country net balance in selected years; 1978 own value missing.\nSource: Forschungsgruppe Wahlen (2026), "
              "Politbarometer 1977-2024 (ZA2391 v17.0.0), weighted; own calculation.", fontsize=7, color=INK2)
     fig.tight_layout()
     save(fig, "fig_judgements")
