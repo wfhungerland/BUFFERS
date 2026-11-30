@@ -12,11 +12,14 @@
 \maketitle
 \begin{abstract}\noindent\input{abstract}
 
-\medskip\noindent\textbf{Keywords:} retrenchment; unemployment; labour-market institutions; political attention; Germany; OECD\\
+\medskip\noindent\textbf{Keywords:} retrenchment; unemployment; reform; salience; dualisation; Germany; OECD\\
 \textbf{JEL:} E24, J65, P16, D72, H55
 \end{abstract}
 \input{body}
-\bibliography{refs}
 \appendix
+\renewcommand{\thesection}{\Alph{section}}
+\counterwithin{table}{section}\counterwithin{figure}{section}
 \input{appendix}
+\input{backmatter}
+\bibliography{refs}
 \end{document}

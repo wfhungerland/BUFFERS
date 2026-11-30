@@ -1,0 +1,345 @@
+\begin{thebibliography}{47}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\href}[2]{#2}
+\providecommand{\path}[1]{#1}
+\providecommand{\DOIprefix}{doi:}
+\providecommand{\ArXivprefix}{arXiv:}
+\providecommand{\URLprefix}{URL: }
+\providecommand{\Pubmedprefix}{pmid:}
+\providecommand{\doi}[1]{\href{http://dx.doi.org/#1}{\path{#1}}}
+\providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Article
+\bibitem[{Abiad and Mody(2005)}]{abiad2005}
+\bibinfo{author}{Abiad, A.}, \bibinfo{author}{Mody, A.}, \bibinfo{year}{2005}.
+\newblock \bibinfo{title}{Financial reform: what shakes it? what shapes it?}
+\newblock \bibinfo{journal}{American Economic Review} \bibinfo{volume}{95},
+  \bibinfo{pages}{66--88}.
+%Type = Misc
+\bibitem[{Armingeon et~al.(2022)Armingeon, Engler and Leemann}]{cpds2022}
+\bibinfo{author}{Armingeon, K.}, \bibinfo{author}{Engler, S.},
+  \bibinfo{author}{Leemann, L.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Comparative political data set 1960--2020}.
+\newblock \bibinfo{howpublished}{Department of Political Science, University of
+  Zurich}.
+%Type = Misc
+\bibitem[{{B{\"o}rsen-Zeitung}(2020)}]{boersen2020}
+\bibinfo{author}{{B{\"o}rsen-Zeitung}}, \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Kurzarbeiterzahl steigt auf rekordhoch}.
+\newblock \bibinfo{howpublished}{Reporting Federal Employment Agency
+  statistics,
+  \url{https://www.boersen-zeitung.de/konjunktur-politik/kurzarbeiterzahl-steigt-auf-rekordhoch}}.
+%Type = Misc
+\bibitem[{{Bundesagentur f{\"u}r Arbeit}(2025)}]{ba2025}
+\bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Chancen und risiken am arbeitsmarkt nach
+  personengruppen, deutschland, dezember 2025}.
+\newblock \bibinfo{howpublished}{N{\"u}rnberg}.
+%Type = Misc
+\bibitem[{{Bundesagentur f{\"u}r Arbeit}(2026a)}]{ba2026a}
+\bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2026}a.
+\newblock \bibinfo{title}{Arbeitslosigkeit im zeitverlauf}.
+\newblock \bibinfo{howpublished}{N{\"u}rnberg, reporting month October 2026}.
+%Type = Misc
+\bibitem[{{Bundesagentur f{\"u}r Arbeit}(2026b)}]{ba2026b}
+\bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2026}b.
+\newblock \bibinfo{title}{Der arbeitsmarkt im jahr 2025: Jahresr{\"u}ckblick}.
+\newblock \bibinfo{howpublished}{Press release, N{\"u}rnberg, 7 January 2026}.
+%Type = Misc
+\bibitem[{{Bundesministerium f{\"u}r Arbeit und Soziales}(2026)}]{bmas2026}
+\bibinfo{author}{{Bundesministerium f{\"u}r Arbeit und Soziales}},
+  \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{Kabinett beschlie{\ss}t arbeitsrechtspaket}.
+\newblock \bibinfo{howpublished}{Press release, Berlin, 18 November 2026}.
+%Type = Article
+\bibitem[{Carling et~al.(2001)Carling, Holmlund and Vejsiu}]{carling2001}
+\bibinfo{author}{Carling, K.}, \bibinfo{author}{Holmlund, B.},
+  \bibinfo{author}{Vejsiu, A.}, \bibinfo{year}{2001}.
+\newblock \bibinfo{title}{Do benefit cuts boost job finding? {S}wedish evidence
+  from the 1990s}.
+\newblock \bibinfo{journal}{Economic Journal} \bibinfo{volume}{111},
+  \bibinfo{pages}{766--790}.
+%Type = Article
+\bibitem[{Ciminelli et~al.(2022)Ciminelli, Duval and Furceri}]{ciminelli2022}
+\bibinfo{author}{Ciminelli, G.}, \bibinfo{author}{Duval, R.},
+  \bibinfo{author}{Furceri, D.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Employment protection deregulation and labor shares
+  in advanced economies}.
+\newblock \bibinfo{journal}{Review of Economics and Statistics}
+  \bibinfo{volume}{104}.
+\newblock \bibinfo{note}{Replication data: Harvard Dataverse,
+  doi:10.7910/DVN/JCP8CM}.
+%Type = Misc
+\bibitem[{{Deutscher Bundestag}(2025)}]{datenhandbuch}
+\bibinfo{author}{{Deutscher Bundestag}}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Datenhandbuch zur geschichte des deutschen
+  bundestages}.
+\newblock \bibinfo{howpublished}{Online edition, Berlin}.
+%Type = Misc
+\bibitem[{{Die Bundeswahlleiterin}(2025)}]{bwl2025}
+\bibinfo{author}{{Die Bundeswahlleiterin}}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Ergebnisse fr{\"u}herer {B}undestagswahlen}.
+\newblock \bibinfo{howpublished}{Wiesbaden}.
+%Type = Misc
+\bibitem[{D{\"o}ring and Manow(2024)}]{parlgov2024}
+\bibinfo{author}{D{\"o}ring, H.}, \bibinfo{author}{Manow, P.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{{ParlGov} 2024 release: Parliaments and governments
+  database}.
+\newblock \bibinfo{howpublished}{Harvard Dataverse}.
+%Type = Article
+\bibitem[{Drazen and Grilli(1993)}]{drazen1993}
+\bibinfo{author}{Drazen, A.}, \bibinfo{author}{Grilli, V.},
+  \bibinfo{year}{1993}.
+\newblock \bibinfo{title}{The benefit of crises for economic reforms}.
+\newblock \bibinfo{journal}{American Economic Review} \bibinfo{volume}{83},
+  \bibinfo{pages}{598--607}.
+%Type = Article
+\bibitem[{Dustmann et~al.(2014)Dustmann, Fitzenberger, Sch{\"o}nberg and
+  Spitz-Oener}]{dustmann2014}
+\bibinfo{author}{Dustmann, C.}, \bibinfo{author}{Fitzenberger, B.},
+  \bibinfo{author}{Sch{\"o}nberg, U.}, \bibinfo{author}{Spitz-Oener, A.},
+  \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{From sick man of {E}urope to economic superstar:
+  {G}ermany's resurgent economy}.
+\newblock \bibinfo{journal}{Journal of Economic Perspectives}
+  \bibinfo{volume}{28}, \bibinfo{pages}{167--188}.
+%Type = Techreport
+\bibitem[{Duval et~al.(2018)Duval, Furceri, Hu, Jalles and Nguyen}]{duval2018}
+\bibinfo{author}{Duval, R.}, \bibinfo{author}{Furceri, D.},
+  \bibinfo{author}{Hu, B.}, \bibinfo{author}{Jalles, J.T.},
+  \bibinfo{author}{Nguyen, H.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{A narrative database of major labor and product
+  market reforms in advanced economies}.
+\newblock \bibinfo{type}{IMF Working Paper} \bibinfo{number}{18/19}.
+  International Monetary Fund.
+%Type = Article
+\bibitem[{Duval et~al.(2021)Duval, Furceri and Miethe}]{duval2021}
+\bibinfo{author}{Duval, R.}, \bibinfo{author}{Furceri, D.},
+  \bibinfo{author}{Miethe, J.}, \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Robust political economy correlates of major product
+  and labor market reforms in advanced economies: evidence from {BAMLE} for
+  logit models}.
+\newblock \bibinfo{journal}{Journal of Applied Econometrics}
+  \bibinfo{volume}{36}, \bibinfo{pages}{98--124}.
+%Type = Book
+\bibitem[{Emmenegger et~al.(2012)Emmenegger, H{\"a}usermann, Palier and
+  Seeleib-Kaiser}]{emmenegger2012}
+\bibinfo{editor}{Emmenegger, P.}, \bibinfo{editor}{H{\"a}usermann, S.},
+  \bibinfo{editor}{Palier, B.}, \bibinfo{editor}{Seeleib-Kaiser, M.} (Eds.),
+  \bibinfo{year}{2012}.
+\newblock \bibinfo{title}{The Age of Dualization: The Changing Face of
+  Inequality in Deindustrializing Societies}.
+\newblock \bibinfo{publisher}{Oxford University Press},
+  \bibinfo{address}{Oxford}.
+%Type = Techreport
+\bibitem[{{European Commission}(2019)}]{ameco2019}
+\bibinfo{author}{{European Commission}}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{{AMECO} database, autumn 2019 vintage}.
+\newblock \bibinfo{type}{Technical Report}. European Commission.
+  \bibinfo{address}{Brussels}.
+%Type = Techreport
+\bibitem[{{European Commission}(2026)}]{ameco2026}
+\bibinfo{author}{{European Commission}}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{AMECO} database, autumn 2026 vintage}.
+\newblock \bibinfo{type}{Technical Report}. European Commission.
+  \bibinfo{address}{Brussels}.
+%Type = Article
+\bibitem[{Firth(1993)}]{firth1993}
+\bibinfo{author}{Firth, D.}, \bibinfo{year}{1993}.
+\newblock \bibinfo{title}{Bias reduction of maximum likelihood estimates}.
+\newblock \bibinfo{journal}{Biometrika} \bibinfo{volume}{80},
+  \bibinfo{pages}{27--38}.
+%Type = Misc
+\bibitem[{Fobbe(2026)}]{fobbe2026}
+\bibinfo{author}{Fobbe, S.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{Corpus der plenarprotokolle des deutschen bundestages
+  ({CPP-BT}), version 2026-09-19}.
+\newblock \bibinfo{howpublished}{Zenodo, doi:10.5281/zenodo.22844952}.
+%Type = Misc
+\bibitem[{{Forschungsgruppe Wahlen, Mannheim}(2026)}]{fgw2026}
+\bibinfo{author}{{Forschungsgruppe Wahlen, Mannheim}}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{Politbarometer 1977--2024 (partielle kumulation)}.
+\newblock \bibinfo{howpublished}{GESIS, K{\"o}ln. ZA2391 Datenfile Version
+  17.0.0, doi:10.4232/1.14611}.
+%Type = Article
+\bibitem[{Hacker(2004)}]{hacker2004}
+\bibinfo{author}{Hacker, J.S.}, \bibinfo{year}{2004}.
+\newblock \bibinfo{title}{Privatizing risk without privatizing the welfare
+  state: the hidden politics of social policy retrenchment in the {U}nited
+  {S}tates}.
+\newblock \bibinfo{journal}{American Political Science Review}
+  \bibinfo{volume}{98}, \bibinfo{pages}{243--260}.
+%Type = Article
+\bibitem[{Hassel(2014)}]{hassel2014}
+\bibinfo{author}{Hassel, A.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{The paradox of liberalization: understanding dualism
+  and the recovery of the {G}erman political economy}.
+\newblock \bibinfo{journal}{British Journal of Industrial Relations}
+  \bibinfo{volume}{52}, \bibinfo{pages}{57--81}.
+%Type = Article
+\bibitem[{Hochmuth et~al.(2021)Hochmuth, Kohlbrecher, Merkl and
+  Gartner}]{hochmuth2021}
+\bibinfo{author}{Hochmuth, B.}, \bibinfo{author}{Kohlbrecher, B.},
+  \bibinfo{author}{Merkl, C.}, \bibinfo{author}{Gartner, H.},
+  \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Hartz {IV} and the decline of {G}erman unemployment:
+  a macroeconomic evaluation}.
+\newblock \bibinfo{journal}{Journal of Economic Dynamics and Control}
+  \bibinfo{volume}{127}, \bibinfo{pages}{104114}.
+%Type = Techreport
+\bibitem[{H{\o}j et~al.(2006)H{\o}j, Galasso, Nicoletti and Dang}]{hoj2006}
+\bibinfo{author}{H{\o}j, J.}, \bibinfo{author}{Galasso, V.},
+  \bibinfo{author}{Nicoletti, G.}, \bibinfo{author}{Dang, T.T.},
+  \bibinfo{year}{2006}.
+\newblock \bibinfo{title}{The political economy of structural reform: empirical
+  evidence from {OECD} countries}.
+\newblock \bibinfo{type}{OECD Economics Department Working Papers}
+  \bibinfo{number}{501}. OECD.
+%Type = Misc
+\bibitem[{{IAB}(2026)}]{iab2026}
+\bibinfo{author}{{IAB}}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{Daten zur {T}arifbindung und betrieblichen
+  {I}nteressenvertretung ({IAB}-{B}etriebspanel 1996--2025)}.
+\newblock \bibinfo{howpublished}{N{\"u}rnberg, 2 April 2026}.
+%Type = Article
+\bibitem[{Kinder and Kiewiet(1981)}]{kinder1981}
+\bibinfo{author}{Kinder, D.R.}, \bibinfo{author}{Kiewiet, D.R.},
+  \bibinfo{year}{1981}.
+\newblock \bibinfo{title}{Sociotropic politics: the {A}merican case}.
+\newblock \bibinfo{journal}{British Journal of Political Science}
+  \bibinfo{volume}{11}, \bibinfo{pages}{129--161}.
+%Type = Misc
+\bibitem[{K{\"o}cher(2023)}]{koecher2023}
+\bibinfo{author}{K{\"o}cher, R.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Halbzeitbilanz}.
+\newblock \bibinfo{howpublished}{Frankfurter Allgemeine Zeitung, 21 September
+  2023; Institut f{\"u}r Demoskopie Allensbach, FAZ-Monatsbericht September
+  2023, table A11,
+  \url{https://www.ifd-allensbach.de/fileadmin/kurzberichte_dokumentationen/FAZ_Sept2023_Halbzeitbilanz.pdf}}.
+%Type = Techreport
+\bibitem[{{OECD}(2026)}]{oecd2026}
+\bibinfo{author}{{OECD}}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{OECD} Economic Outlook 119}.
+\newblock \bibinfo{type}{Technical Report}. OECD. \bibinfo{address}{Paris}.
+%Type = Misc
+\bibitem[{{OECD and AIAS}(2025)}]{ictwss2025}
+\bibinfo{author}{{OECD and AIAS}}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{{OECD/AIAS ICTWSS} database: trade union density and
+  collective bargaining coverage}.
+\newblock \bibinfo{howpublished}{OECD Data Explorer, accessed November 2026}.
+%Type = Article
+\bibitem[{Palier and Thelen(2010)}]{palier2010}
+\bibinfo{author}{Palier, B.}, \bibinfo{author}{Thelen, K.},
+  \bibinfo{year}{2010}.
+\newblock \bibinfo{title}{Institutionalizing dualism: complementarities and
+  change in {F}rance and {G}ermany}.
+\newblock \bibinfo{journal}{Politics \& Society} \bibinfo{volume}{38},
+  \bibinfo{pages}{119--148}.
+%Type = Article
+\bibitem[{Pierson(1996)}]{pierson1996}
+\bibinfo{author}{Pierson, P.}, \bibinfo{year}{1996}.
+\newblock \bibinfo{title}{The new politics of the welfare state}.
+\newblock \bibinfo{journal}{World Politics} \bibinfo{volume}{48},
+  \bibinfo{pages}{143--179}.
+%Type = Article
+\bibitem[{Pitlik and Wirth(2003)}]{pitlik2003}
+\bibinfo{author}{Pitlik, H.}, \bibinfo{author}{Wirth, S.},
+  \bibinfo{year}{2003}.
+\newblock \bibinfo{title}{Do crises promote the extent of economic
+  liberalization? {A}n empirical test}.
+\newblock \bibinfo{journal}{European Journal of Political Economy}
+  \bibinfo{volume}{19}, \bibinfo{pages}{565--581}.
+%Type = Article
+\bibitem[{Potrafke(2010)}]{potrafke2010}
+\bibinfo{author}{Potrafke, N.}, \bibinfo{year}{2010}.
+\newblock \bibinfo{title}{Labor market deregulation and globalization:
+  empirical evidence from {OECD} countries}.
+\newblock \bibinfo{journal}{Review of World Economics} \bibinfo{volume}{146},
+  \bibinfo{pages}{545--571}.
+%Type = Article
+\bibitem[{Rodrik(1996)}]{rodrik1996}
+\bibinfo{author}{Rodrik, D.}, \bibinfo{year}{1996}.
+\newblock \bibinfo{title}{Understanding economic policy reform}.
+\newblock \bibinfo{journal}{Journal of Economic Literature}
+  \bibinfo{volume}{34}, \bibinfo{pages}{9--41}.
+%Type = Article
+\bibitem[{Ross(2000)}]{ross2000}
+\bibinfo{author}{Ross, F.}, \bibinfo{year}{2000}.
+\newblock \bibinfo{title}{Interests and choice in the `not quite so new'
+  politics of welfare}.
+\newblock \bibinfo{journal}{West European Politics} \bibinfo{volume}{23},
+  \bibinfo{pages}{11--34}.
+%Type = Book
+\bibitem[{Rueda(2007)}]{rueda2007}
+\bibinfo{author}{Rueda, D.}, \bibinfo{year}{2007}.
+\newblock \bibinfo{title}{Social Democracy Inside Out: Partisanship and Labor
+  Market Policy in Advanced Industrialized Democracies}.
+\newblock \bibinfo{publisher}{Oxford University Press},
+  \bibinfo{address}{Oxford}.
+%Type = Book
+\bibitem[{Saint-Paul(2000)}]{saintpaul2000}
+\bibinfo{author}{Saint-Paul, G.}, \bibinfo{year}{2000}.
+\newblock \bibinfo{title}{The Political Economy of Labour Market Institutions}.
+\newblock \bibinfo{publisher}{Oxford University Press},
+  \bibinfo{address}{Oxford}.
+%Type = Misc
+\bibitem[{Scruggs et~al.(2022)}]{cwep2022}
+\bibinfo{author}{Scruggs, L.}, et~al., \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Comparative welfare entitlements project ({CWEP}),
+  global 2022\_12}.
+\newblock \bibinfo{howpublished}{Harvard Dataverse, doi:10.7910/DVN/HAJU6U}.
+%Type = Book
+\bibitem[{Streeck(2009)}]{streeck2009}
+\bibinfo{author}{Streeck, W.}, \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Re-Forming Capitalism: Institutional Change in the
+  {G}erman Political Economy}.
+\newblock \bibinfo{publisher}{Oxford University Press},
+  \bibinfo{address}{Oxford}.
+%Type = Book
+\bibitem[{Streeck and Thelen(2005)}]{streeck2005}
+\bibinfo{editor}{Streeck, W.}, \bibinfo{editor}{Thelen, K.} (Eds.),
+  \bibinfo{year}{2005}.
+\newblock \bibinfo{title}{Beyond Continuity: Institutional Change in Advanced
+  Political Economies}.
+\newblock \bibinfo{publisher}{Oxford University Press},
+  \bibinfo{address}{Oxford}.
+%Type = Book
+\bibitem[{Thelen(2014)}]{thelen2014}
+\bibinfo{author}{Thelen, K.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Varieties of Liberalization and the New Politics of
+  Social Solidarity}.
+\newblock \bibinfo{publisher}{Cambridge University Press},
+  \bibinfo{address}{Cambridge}.
+%Type = Book
+\bibitem[{Tsebelis(2002)}]{tsebelis2002}
+\bibinfo{author}{Tsebelis, G.}, \bibinfo{year}{2002}.
+\newblock \bibinfo{title}{Veto Players: How Political Institutions Work}.
+\newblock \bibinfo{publisher}{Princeton University Press},
+  \bibinfo{address}{Princeton}.
+%Type = Book
+\bibitem[{Vis(2010)}]{vis2010}
+\bibinfo{author}{Vis, B.}, \bibinfo{year}{2010}.
+\newblock \bibinfo{title}{Politics of Risk-taking: Welfare State Reform in
+  Advanced Democracies}.
+\newblock \bibinfo{publisher}{Amsterdam University Press},
+  \bibinfo{address}{Amsterdam}.
+%Type = Book
+\bibitem[{Visser and Hemerijck(1997)}]{visser1997}
+\bibinfo{author}{Visser, J.}, \bibinfo{author}{Hemerijck, A.},
+  \bibinfo{year}{1997}.
+\newblock \bibinfo{title}{`{A} {D}utch Miracle': Job Growth, Welfare Reform and
+  Corporatism in the {N}etherlands}.
+\newblock \bibinfo{publisher}{Amsterdam University Press},
+  \bibinfo{address}{Amsterdam}.
+%Type = Article
+\bibitem[{Wlezien(2005)}]{wlezien2005}
+\bibinfo{author}{Wlezien, C.}, \bibinfo{year}{2005}.
+\newblock \bibinfo{title}{On the salience of political issues: the problem with
+  `most important problem'}.
+\newblock \bibinfo{journal}{Electoral Studies} \bibinfo{volume}{24},
+  \bibinfo{pages}{555--579}.
+
+\end{thebibliography}

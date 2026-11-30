@@ -1,26 +1,25 @@
 # Einreichen: Schritt für Schritt
 
-Vorher: dienstliche Freigabe einholen (Nebentätigkeit/Veröffentlichung). Ohne Freigabe nichts hochladen.
+Vorher: dienstliche Freigabe einholen. Ohne Freigabe nichts hochladen.
 
 ## 1. SSRN (Working Paper)
 
-1. [ssrn.com](https://www.ssrn.com) öffnen, oben rechts „Sign in“ bzw. „Register“ (kostenlos).
+1. [ssrn.com](https://www.ssrn.com) öffnen, anmelden oder kostenlos registrieren.
 2. „Submit a Paper“ wählen.
-3. Datei hochladen: `manuscript/submission/Hungerland (2026) The defeated enemy (SSRN working paper).pdf`.
-4. Titel, Untertitel, Abstract, Schlagwörter und JEL-Codes aus dem PDF (Seite 1) übernehmen.
-5. Klassifikation: „Political Economy“ und „Labor: Public Policy“ wählen; Netzwerke ERN und PSN reichen.
-6. „Personal capacity“-Hinweis ist auf Seite 1; keine Dienststelle als Affiliation angeben, sofern die Freigabe nichts anderes sagt.
-7. Absenden. SSRN prüft einige Tage, dann gibt es eine dauerhafte Adresse.
+3. Datei hochladen: `manuscript/submission/Hungerland (2026) The defeated enemy (working paper).pdf`.
+4. Titel, Abstract, Schlagwörter und JEL-Codes von Seite 1 übernehmen.
+5. Alternativ: beim EJPE-Upload das Häkchen „post on SSRN“ setzen; dann entfällt Schritt 1.
 
 ## 2. European Journal of Political Economy
 
-1. Autorenrichtlinien prüfen: [Guide for authors](https://www.sciencedirect.com/journal/european-journal-of-political-economy/publish/guide-for-authors) (von hier aus nicht erreichbar; Länge, Anonymisierung und Zitierweise dort gegenlesen).
-2. Einreichung über den Link „Submit your article“ auf der Zeitschriftenseite (Elsevier Editorial Manager), Konto anlegen.
-3. Dateien aus `manuscript/submission/ejpe/` hochladen:
-   - `manuscript_anonymised.docx` (ohne Namen),
-   - `title_page.docx` (Name, Adresse, Erklärung; Platzhalter vorher ausfüllen),
-   - `highlights.txt` (fünf Punkte, je unter 85 Zeichen),
-   - `cover_letter.docx` (Ort, Datum ergänzen),
-   - Angaben aus `declarations.docx` in die Formularfelder übernehmen (Interessenkonflikte, Datenverfügbarkeit, KI-Nutzung).
-4. Grafiken liegen eingebettet im Manuskript; falls einzeln verlangt: `figures/fig_speccurve.png`, `fig_salience.png`, `fig_judgements.png`, `fig_topics.png`.
-5. Vor dem Absenden: im Manuskript keine Hinweise auf den eigenen Namen; die Repository-Adresse erst nach Annahme nennen.
+Das Journal begutachtet einseitig anonym: Der Name darf im Manuskript stehen.
+
+1. Platzhalter in eckigen Klammern ausfüllen: Affiliation, Adresse, E-Mail (`latex_source/ejpe.tex`, `latex_source/title_page.tex`), Ort und Datum (`latex_source/cover_letter.tex`), Repository-Link (`latex_source/backmatter.tex`).
+2. Einreichung über „Submit your article“ auf der [Zeitschriftenseite](https://www.sciencedirect.com/journal/european-journal-of-political-economy).
+3. Hochladen aus `manuscript/submission/ejpe/`:
+   - Manuskript: alle Dateien aus `latex_source/` (LaTeX-Quelle ist Pflicht, ein PDF allein reicht nicht) und zur Ansicht `manuscript.pdf`,
+   - Abbildungen einzeln: `latex_source/figures/`,
+   - `highlights.pdf` bzw. `highlights.tex` (Dateiname muss „highlights“ enthalten),
+   - `title_page.pdf`, `cover_letter.pdf`.
+4. Interessenkonflikte: das Elsevier-Formular („declarations tool“) im System ausfüllen; es erzeugt selbst eine Word-Datei. Text dafür in `declarations.pdf`.
+5. KI-Erklärung steht am Ende des Manuskripts; Wortlaut prüfen.

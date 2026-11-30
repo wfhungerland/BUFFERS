@@ -1,0 +1,41 @@
+\section{Data and coding}\label{app:coding}
+
+\paragraph{Search protocol.} For every year from 1965 to 2026, laws were identified from the Bundestag's records of legislative proceedings (1976--2021) and from the plenary protocols (1965--76, 2018--26), with the IAB chronicle of labour-market policy as a content source. The search did not use unemployment, output or recession data and gave each year the same effort. Of 65 laws in an earlier coding built around downturns, 59 were also found by the year-by-year search. The search found 166 laws in total, 165 of them with a known date of passage; one law of 1986 could not be dated and is excluded from the annual series. Ordinances, mainly on short-time work, are listed but not coded.
+
+\paragraph{Coding.} Direction is coded from the point of view of the protected person: a cut reduces rights, benefit levels or durations, or tightens conditions; a loosening of dismissal protection counts as a cut. Size is coded 1 (minor or technical), 2 (moderate) or 3 (major: a large group's benefit level, duration or protection changes substantially). The motive is the first aim stated in the bill's explanatory memorandum or in the government's statement on passage. For 95 of the 166 laws the main provision is confirmed in the cited source, for 77 of them in primary Bundestag documents. Hartz IV (2005) is coded as a change at the margin because it replaced unemployment assistance, a means-tested benefit, with minimum income support; coding it as a core cut raises the coefficient in table~\ref{tab:logit} from 0.48 to 0.53 (0.20).
+
+\paragraph{Second coder.} Both codings were prepared with an AI assistant (Claude, Anthropic) working under the written protocol, in separate runs; the author reviewed the results. The second coder recoded direction, size and target from the item descriptions and sources, without the first coder's codes and without cycle data. Agreement on direction is 76 percent (Cohen's kappa 0.67), on cut versus other 97 percent, on target 99 percent; both coders identify the same thirteen core-cut years. The second coder worked from the first coder's descriptions, so the two codings are not fully independent. They are a check on consistency, not on the completeness of the search.
+
+\paragraph{Files.} The coding, the second coder's file, all scripts and the derived series are in the replication repository. Survey microdata (GESIS ZA2391) cannot be redistributed.
+
+\section{Robustness}\label{app:robust}
+
+\paragraph{Specification curve.} Figure~\ref{fig:spec} shows the coefficient on the rise in unemployment in 192 specifications: three outcome definitions (cuts; cuts or mixed laws; moderate or major cuts), unemployment windows of one to four years, the registered or the ILO unemployment rate, four sets of controls (none, fiscal, political, both) and two periods (1968--2026, 1968--2004). The coefficient is positive in every specification, significant at 10 percent in 58 percent and at 5 percent in 38 percent of them. It is significant in 85 percent of specifications without controls and in 2 percent of those with both fiscal and political controls.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/figA1_speccurve.pdf}
+\caption{Specification curve: effect of rising unemployment on core cuts}\label{fig:spec}
+\figurenote{Upper panel: coefficient on the three-year rise in unemployment in 192 penalised-likelihood logits, sorted by size; blue: $p<0.05$, grey: not significant at 5 percent; bars: 95 percent intervals. Lower panel: specification choices behind each estimate. Source: own calculation.}
+\end{figure}
+
+\paragraph{Political controls.} With fiscal and political controls (cabinet share of left parties, grand coalition, an opposition-only majority in the Bundesrat, a change of government, years to the next election), the coefficient on unemployment is 0.30 (0.26). Only the Bundesrat variable comes close to significance (1.99, s.e. 1.28). With thirteen events the odds ratios of the political variables have wide intervals; that of a grand coalition lies between 0.02 and 6. Adding the far-right vote share at the last federal election leaves the unemployment coefficient almost unchanged (0.28, s.e. 0.25); the odds ratio of the far-right share lies between 0.76 and 1.27 per point.
+
+\paragraph{Out-of-sample prediction.} A model fitted on 1968--2004 with the rise in unemployment as the only regressor expects 4.7 core-cut years in 2005--26 given the observed unemployment changes, and 6.9 if unemployment had risen as often and as much as before 2005; one was observed. Under the model, the probability of at most one cut year is 0.03 (0.05 with the ILO rate). Adding an indicator for a cut in the previous three years does not change the result.
+
+\paragraph{Saturation.} In the OECD panel, a one-point higher employment-protection index raises the probability that the index falls by 7.4 percentage points (s.e. 3.5); the lagged replacement rate has no effect. A liberalisation in the previous three years lowers the probability of another by about six points in the IMF data (s.e. 2.0) but not for the OECD index, and it adds nothing to the German annual model.
+
+\paragraph{Unemployment response.} In annual regressions of the change in unemployment on the current and lagged change in the output gap (HAC standard errors), the cumulative response with the AMECO gap (1967--2025) is $-0.55$ (0.09) up to 2006, $-0.29$ (0.10) in 2007--21 and $-0.35$ (0.07) in 2022--25; the difference between 2022--25 and the base is 0.20 (0.12). With the OECD gap (1993--2025) the difference is 0.27 (0.09). Measured from peak to trough of the output gap, unemployment rose by 0.38 points per point of gap in 2022--25, against 0.29 to 1.08 in the five downturns between 1965 and 2005.
+
+\section{Attention measures}\label{app:attention}
+
+\paragraph{Survey.} Problem categories of the Politbarometer were grouped into topics; unemployment comprises codes 14 and 90. A regression of unemployment salience on the unemployment rate, its change and the shares naming migration and prices (1986--2024) gives coefficients of 11.95 (0.69), $-0.18$ (1.36), $-0.16$ (0.08) and $-0.15$ (0.11). The series is West German until 1990.
+
+\paragraph{Parliament.} Nineteen topic dictionaries were counted on all plenary records; hits on dismissal protection near tenancy vocabulary and hyphenated benefit names were excluded. Precision, from 1,170 hand-coded hits, ranges from 0.75 to 1.00 by topic and period. Figure~\ref{fig:topics} shows three groups of topics over time.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/figA2_topics.pdf}
+\caption{Economic-policy topics in Bundestag debates, 1950--2025}\label{fig:topics}
+\figurenote{Mentions per million words, three-year centred mean. Economic outcomes: unemployment, inflation, public debt, growth, energy prices, skills shortage. Labour versus capital: strikes, codetermination, collective bargaining, wages, working time, worker protection. Location, competitiveness, bureaucracy: the three topics of the same names. Source: \citet{fobbe2026}; own calculation.}
+\end{figure}

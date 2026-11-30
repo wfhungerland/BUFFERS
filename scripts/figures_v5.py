@@ -48,19 +48,22 @@ def fig1():
     core = it[(it.target == "core") & (it.direction.isin(["cut", "deregulation"]))]
     yrs = core.groupby("year")["size"].max()
     fig, ax = plt.subplots(figsize=(W, 2.9))
-    ax.plot(u.index, u.values, color=BLUE, lw=1.8)
-    top = 14.3
+    ax.axvspan(2022, 2025, color="#f2f2f2", zorder=0, lw=0)
+    widths = {1: 0.8, 2: 1.8, 3: 3.2}
     for y, sz in yrs.items():
-        ax.vlines(y, 0, top, color=ORANGE, lw=0.6 + 0.5 * sz, alpha=0.35 + 0.15 * sz, zorder=0)
-    ax.set_ylim(0, 15)
+        ax.vlines(y, 0, 14.5, color=ORANGE, lw=widths[int(sz)], alpha=0.75, zorder=1)
+    ax.plot(u.index, u.values, color=BLUE, lw=1.8, zorder=2)
+    ax.axvline(1990.5, color=GREY, lw=0.6, ls=":", zorder=1)
+    ax.annotate("West Germany | Germany", (1990.5, 14.9), ha="center", fontsize=7, color=INK2)
+    ax.annotate("2022-25", (2023.5, 14.9), ha="center", fontsize=7, color=INK2)
+    ax.set_ylim(0, 15.5)
     ax.set_xlim(1964, 2027)
     ax.set_ylabel("Registered unemployment rate (%)")
     style(ax)
-    ax.annotate("Unemployment rate", (2009.5, 9.6), color=BLUE, fontsize=8, ha="left")
-    ax.annotate("Orange lines: years with a cut to core\nlabour-market protection (width: size)", (1964.8, 13.4),
-                color=ORANGE, fontsize=8, ha="left", va="center", bbox={"facecolor": "white", "edgecolor": "none", "pad": 1})
-    ax.annotate("2019: narrow rule\nfor bank risk-takers", (2019, 5.0), xytext=(2008.5, 2.0), fontsize=7, color=INK2,
-                arrowprops={"arrowstyle": "-", "color": INK2, "lw": 0.6})
+    from matplotlib.lines import Line2D
+    h = [Line2D([0], [0], color=BLUE, lw=1.8)] + [Line2D([0], [0], color=ORANGE, lw=widths[k], alpha=0.75) for k in (1, 2, 3)]
+    ax.legend(h, ["Unemployment rate", "Core cut: minor", "moderate", "major"], loc="upper left", ncol=4, fontsize=7.5,
+              bbox_to_anchor=(0, -0.12), handlelength=1.8, columnspacing=1.2)
     save(fig, "fig1_timeline")
 
 
@@ -70,14 +73,16 @@ def fig2():
     bins = [-np.inf, -1, 0, 1, 2, np.inf]
     labels = ["below -1", "-1 to 0", "0 to 1", "1 to 2", "above 2"]
     fig, ax = plt.subplots(figsize=(W, 2.7))
-    for k, (col, lab, colr, (a, b)) in enumerate((("imf_core_lib", "Liberalisation of dismissal protection or benefits (IMF, 1973-2013)", BLUE, (1973, 2013)),
-                                                   ("epl_fall", "Fall in the OECD protection index, regular contracts (1986-2025)", ORANGE, (1986, 2025)))):
+    for k, (col, lab, colr, (a, b)) in enumerate((("imf_core_lib", "Blue: IMF, liberalisation of dismissal protection or benefits, 1973-2013", BLUE, (1973, 2013)),
+                                                   ("epl_fall", "Orange: OECD index for regular contracts falls by more than 0.05, 1986-2025", ORANGE, (1986, 2025)))):
         z = d[(d.year >= a) & (d.year <= b)].dropna(subset=[col, "du3"]).copy()
         z["bin"] = pd.cut(z.du3, bins, labels=labels)
         g = z.groupby("bin", observed=True)[col].agg(["mean", "count"])
         se = np.sqrt(g["mean"] * (1 - g["mean"]) / g["count"])
         x = np.arange(len(g)) + (k - 0.5) * 0.36
         ax.bar(x, 100 * g["mean"], width=0.34, color=colr, label=lab)
+        for xi, (mv, nv) in zip(x, zip(g["mean"], g["count"])):
+            ax.annotate(f"n={nv}", (xi, 0.3), ha="center", fontsize=6, color="white" if mv > 0.03 else INK2)
         lo = np.minimum(196 * se, 100 * g["mean"])
         ax.errorbar(x, 100 * g["mean"], yerr=[lo, 196 * se], fmt="none", ecolor=INK2, lw=0.7, capsize=2)
     ax.set_xticks(range(len(labels)))
@@ -104,7 +109,7 @@ def fig3():
     for y in (1990, 1993, 1998, 2003, 2005, 2009, 2015, 2019, 2024):
         ax.annotate(str(y), (z.u[y], z.s[y]), xytext=(4, 2), textcoords="offset points", fontsize=7, color=INK2)
     ax.set_xlabel("Registered unemployment rate (%)")
-    ax.set_ylabel("Name unemployment as a top problem (%)")
+    ax.set_ylabel("Share naming unemployment\nas a top problem (%)")
     ax.set_ylim(0, 95)
     ax.legend(loc="upper left")
     style(ax)
@@ -121,12 +126,11 @@ def fig4():
     ax.axhline(0, color=INK2, lw=0.6)
     ax.axvline(1990.5, color=GREY, lw=0.6, ls=":")
     ax.annotate("West Germany | Germany", (1990.5, 74), ha="center", fontsize=7, color=INK2)
-    for y in (1982, 1993, 2003, 2024):
-        ax.plot([y, y], [pb.country_net[y], pb.own_net[y]], color=GREY, lw=0.6, ls="-", zorder=0)
-    ax.annotate("2024: own +49,\ncountry -26", (2024, -26), xytext=(2011, -52), fontsize=7, color=INK2,
-                arrowprops={"arrowstyle": "-", "color": INK2, "lw": 0.6})
-    ax.annotate("2003: own +32,\ncountry -59", (2003, -59), xytext=(2005.5, -64), fontsize=7, color=INK2,
-                arrowprops={"arrowstyle": "-", "color": INK2, "lw": 0.6})
+    for y, dy in ((1993, 9), (2003, 9), (2024, 9)):
+        ax.scatter([y], [pb.own_net[y]], s=22, color=ORANGE, zorder=3, edgecolor="white", lw=0.8)
+        ax.annotate(f"{pb.own_net[y]:+.0f}", (y, pb.own_net[y]), xytext=(0, dy), textcoords="offset points", ha="center", fontsize=7, color=ORANGE)
+    for x0, x1 in ((1992, 1993), (2001, 2005), (2022, 2024)):
+        ax.axvspan(x0, x1, color="#f2f2f2", zorder=0, lw=0)
     ax.set_xlim(1976, 2040)
     ax.set_ylim(-68, 80)
     ax.set_xticks([1980, 1990, 2000, 2010, 2020])
@@ -160,27 +164,42 @@ def figA1():
     sc = pd.read_csv("results/reform_speccurve.csv")
     sc["z"] = sc.b / sc.se
     q = sc.sort_values("b").reset_index(drop=True)
-    fig, ax = plt.subplots(figsize=(W, 2.6))
+    q.index = q.index + 1
+    fig, (ax, bx) = plt.subplots(2, 1, figsize=(W, 4.2), sharex=True, gridspec_kw={"height_ratios": [2.2, 1.6], "hspace": 0.08})
     ax.vlines(q.index, q.b - 1.96 * q.se, q.b + 1.96 * q.se, color=GRID, lw=1)
-    colors = [BLUE if v > 1.96 else "#9fc3ef" if v > 1.645 else GREY for v in q.z]
-    ax.scatter(q.index, q.b, c=colors, s=7, zorder=3)
+    sig = q.z > 1.96
+    ax.scatter(q.index[sig], q.b[sig], c=BLUE, s=8, zorder=3, label="p < 0.05")
+    ax.scatter(q.index[~sig], q.b[~sig], c=GREY, s=8, zorder=3, label="not significant at 5 %")
     ax.axhline(0, color=INK2, lw=0.6)
-    ax.set_xlabel("192 specifications, sorted by estimate")
-    ax.set_ylabel("Effect of rising unemployment\n(logit coefficient)")
+    ax.set_ylabel("Coefficient on\nrising unemployment")
+    ax.legend(loc="upper left")
     style(ax)
+    rows = [("controls", "none"), ("controls", "fiscal"), ("controls", "political"), ("controls", "both"),
+            ("period", "pre2005"), ("measure", "dilo"), ("k", 1), ("k", 4)]
+    labels = ["no controls", "fiscal controls", "political controls", "fiscal + political", "1968-2004 only", "ILO rate", "1-year change", "4-year change"]
+    for i, ((col, val), lab) in enumerate(zip(rows, labels)):
+        m = q[col] == val
+        bx.scatter(q.index[m], [i] * m.sum(), s=3, color=INK2, marker="|")
+    bx.set_yticks(range(len(labels)))
+    bx.set_yticklabels(labels, fontsize=7)
+    bx.invert_yaxis()
+    bx.set_xlabel("Specifications, sorted by coefficient")
+    bx.spines[["top", "right"]].set_visible(False)
+    bx.set_xlim(0, len(q) + 1)
     save(fig, "figA1_speccurve")
 
 
 def figA2():
     from plenum_topics import GROUPS
     pl = pd.read_csv("results/plenum_topics.csv", index_col=0).loc[1950:2025]
-    g = pd.DataFrame({k: pl[v].sum(axis=1) for k, v in GROUPS.items()}).rolling(3, center=True, min_periods=2).mean()
-    keep = {"Economy as outcome": BLUE, "Labour against capital": "#00b894", "Supply side and location": ORANGE}
+    ren = {"Economy as outcome": "Economic outcomes", "Labour against capital": "Labour versus capital", "Supply side and location": "Location, competitiveness, bureaucracy"}
+    g = pd.DataFrame({ren.get(k, k): pl[v].sum(axis=1) for k, v in GROUPS.items()}).rolling(3, center=True, min_periods=2).mean()
+    keep = {"Economic outcomes": BLUE, "Labour versus capital": "#00b894", "Location, competitiveness, bureaucracy": ORANGE}
     fig, ax = plt.subplots(figsize=(W, 2.8))
     for k, c in keep.items():
         ax.plot(g.index, g[k], color=c, lw=1.4)
         ax.annotate(k, (2025.5, g[k].iloc[-1]), fontsize=8, color=c, va="center")
-    ax.set_xlim(1950, 2042)
+    ax.set_xlim(1950, 2050)
     ax.set_xticks([1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020])
     ax.spines["bottom"].set_bounds(1950, 2025)
     ax.set_ylabel("Mentions per million words\n(3-year mean)")

@@ -9,3 +9,6 @@ latex/*.out
 latex/*.bbl
 latex/*.blg
 latex/*.spl
+latex/**/*.aux
+latex/**/*.log
+latex/**/*.out
