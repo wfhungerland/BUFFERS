@@ -1,6 +1,6 @@
 # Replication package
 
-Hungerland, W.-F. (2026). *The defeated enemy: Unemployment and the politics of labour-market retrenchment in Germany and the OECD, 1968–2026.* Working paper.
+Hungerland, W.-F. (2026). *The defeated enemy: Unemployment and cuts to labour protection in Germany, 1968–2026.* Working paper.
 
 Archived on Zenodo: [https://doi.org/10.5281/zenodo.24695079](https://doi.org/10.5281/zenodo.24695079) (all versions).
 

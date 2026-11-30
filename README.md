@@ -1,6 +1,6 @@
 # The defeated enemy
 
-Working paper: *The defeated enemy: Unemployment and the politics of labour-market retrenchment in Germany and the OECD, 1968–2026* (Wolf-Fabian Hungerland, 2026). Written in a personal capacity.
+Working paper: *The defeated enemy: Unemployment and cuts to labour protection in Germany, 1968–2026* (Wolf-Fabian Hungerland, 2026). Written in a personal capacity.
 
 - Paper (PDF): `manuscript/submission/Hungerland (2026) The defeated enemy (working paper).pdf`
 - LaTeX source: `latex/`
