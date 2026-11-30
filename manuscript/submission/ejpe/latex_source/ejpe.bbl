@@ -68,9 +68,9 @@
 \newblock \bibinfo{title}{Employment protection deregulation and labor shares
   in advanced economies}.
 \newblock \bibinfo{journal}{Review of Economics and Statistics}
-  \bibinfo{volume}{104}.
-\newblock \bibinfo{note}{Replication data: Harvard Dataverse,
-  doi:10.7910/DVN/JCP8CM}.
+  \bibinfo{volume}{104}, \bibinfo{pages}{1174--1190}.
+\newblock \DOIprefix\doi{10.1162/rest_a_00983}. \bibinfo{note}{replication
+  data: Harvard Dataverse, doi:10.7910/DVN/JCP8CM}.
 %Type = Misc
 \bibitem[{{Deutscher Bundestag}(2025)}]{datenhandbuch}
 \bibinfo{author}{{Deutscher Bundestag}}, \bibinfo{year}{2025}.

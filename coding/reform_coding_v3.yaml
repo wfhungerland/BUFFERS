@@ -29,12 +29,12 @@ fields:
   found_via_v2_check: item was missed by the sweep and only added when the finished sweep was checked against v2
   frame_ref: record in the sampling frame (GESTA number or plenary-protocol session)
 counts:
-  items: 166
+  items: 168  # 166 from the sweep, 2 added after the IAB-chronicle recall check (Dec 2026)
   per_decade:
     1960s: 7
     1970s: 20
-    1980s: 20
-    1990s: 35
+    1980s: 21
+    1990s: 36
     2000s: 40
     2010s: 19
     2020s: 25
