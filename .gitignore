@@ -3,3 +3,9 @@ data/
 __pycache__/
 .DS_Store
 ~$*
+latex/*.aux
+latex/*.log
+latex/*.out
+latex/*.bbl
+latex/*.blg
+latex/*.spl
