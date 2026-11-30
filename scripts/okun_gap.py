@@ -33,7 +33,10 @@ AMECO_URL = ("https://ec.europa.eu/economy_finance/ameco/wq/series?fullVariable=
              "&lastYear=0&defaultCountries=0")
 OECD_URL = ("https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/DEU.GAP.A"
             "?startPeriod=1990&format=csvfilewithlabels")
-BA_URL = "https://newswolf.eu/claude-daten/GD/arbeit/destatis/ba_alo_dwo.xlsx"
+# Statistik der Bundesagentur fuer Arbeit, "Arbeitslosigkeit im Zeitverlauf" (product ID 562), reporting month
+# October 2026, from https://statistik.arbeitsagentur.de. Redistribution with attribution is permitted by the BA terms;
+# a copy is kept in sources/ so that the results can be reproduced without downloading.
+BA_FILE = "sources/ba_arbeitslosigkeit_im_zeitverlauf_2026-10.xlsx"
 
 # Method A (main): output-gap peak to output-gap trough (AMECO), unemployment change over the
 # same years and with a one-year lag (trough + 1), because unemployment lags output.
@@ -72,7 +75,7 @@ def oecd_gap():
 
 
 def ba_rates():
-    wb = openpyxl.load_workbook(fetch(BA_URL, f"{RAW}/ba_alo_dwo.xlsx"), read_only=True, data_only=True)
+    wb = openpyxl.load_workbook(BA_FILE, read_only=True, data_only=True)
     dep, civ = {}, {}
     for r in wb["Tabelle 1.1"].iter_rows(values_only=True):  # West, 1950-1990
         if isinstance(r[0], int) and isinstance(r[7], (int, float)):

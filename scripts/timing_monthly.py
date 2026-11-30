@@ -29,7 +29,7 @@ BLUE, ORANGE, GREY, INK2 = "#257de0", "#f47230", "#b8bcc4", "#555a63"
 
 
 def monthly():
-    wb = openpyxl.load_workbook("data/raw/ba_alo_dwo.xlsx", read_only=True, data_only=True)
+    wb = openpyxl.load_workbook("sources/ba_arbeitslosigkeit_im_zeitverlauf_2026-10.xlsx", read_only=True, data_only=True)
     west, de = {}, {}
 
     def read(sheet, cols):

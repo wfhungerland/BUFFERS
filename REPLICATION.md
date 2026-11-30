@@ -16,11 +16,12 @@ This repository contains the legislative coding, all derived series used in the 
 | `figures/` | Figures as PDF and PNG. |
 | `latex/` | Paper source (`wp.tex` working paper, `ejpe.tex` journal version; text in `body.tex`, `appendix.tex`, `abstract.tex`). |
 
-## 2. Raw data (place under `data/raw/`, not tracked)
+## 2. Raw data
+
+The Federal Employment Agency's *Arbeitslosigkeit im Zeitverlauf* (product ID 562, annual and monthly registered unemployment, West Germany from 1950, Germany from 1991; reporting month October 2026, [https://statistik.arbeitsagentur.de](https://statistik.arbeitsagentur.de)) is included as `sources/ba_arbeitslosigkeit_im_zeitverlauf_2026-10.xlsx`; the BA terms permit redistribution with attribution. All other raw data go under `data/raw/` (not tracked):
 
 | File or folder | Source | Used by |
 |---|---|---|
-| `ba_alo_dwo.xlsx` | Federal Employment Agency, statistics portal, *Arbeitslosigkeit im Zeitverlauf* (annual and monthly tables, West Germany from 1950, Germany from 1991) | `okun_gap.py`, `timing_monthly.py`, `reform_v3.py` |
 | `gesis/ZA2391_v17-0-0.dta` | Forschungsgruppe Wahlen, Politbarometer 1977–2024 (Partielle Kumulation), GESIS ZA2391, version 17.0.0, doi:10.4232/1.14611. **Restricted: register with GESIS and download yourself; the file may not be redistributed.** | `politbarometer.py`, `insider_fear.py` |
 | `cppbt/` | Fobbe, S., Corpus der Plenarprotokolle des Deutschen Bundestages (CPP-BT), version 2026-09-19, Zenodo, doi:10.5281/zenodo.22844952 (text files) | `plenum_*.py` |
 | `ba_flows/` | Federal Employment Agency, *Chancen und Risiken am Arbeitsmarkt nach Personengruppen* (December 2025) | `flows_groups.py` |
