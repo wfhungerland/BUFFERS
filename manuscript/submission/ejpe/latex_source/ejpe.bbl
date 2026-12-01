@@ -1,4 +1,4 @@
-\begin{thebibliography}{53}
+\begin{thebibliography}{54}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -14,38 +14,39 @@
 %Type = Article
 \bibitem[{Abiad and Mody(2005)}]{abiad2005}
 \bibinfo{author}{Abiad, A.}, \bibinfo{author}{Mody, A.}, \bibinfo{year}{2005}.
-\newblock \bibinfo{title}{Financial reform: what shakes it? what shapes it?}
+\newblock \bibinfo{title}{Financial reform: what shakes it? {W}hat shapes it?}
 \newblock \bibinfo{journal}{American Economic Review} \bibinfo{volume}{95},
   \bibinfo{pages}{66--88}.
 %Type = Misc
 \bibitem[{Armingeon et~al.(2022)Armingeon, Engler and Leemann}]{cpds2022}
 \bibinfo{author}{Armingeon, K.}, \bibinfo{author}{Engler, S.},
   \bibinfo{author}{Leemann, L.}, \bibinfo{year}{2022}.
-\newblock \bibinfo{title}{Comparative political data set 1960--2020}.
+\newblock \bibinfo{title}{{Comparative Political Data Set} 1960--2020}.
 \newblock \bibinfo{howpublished}{Department of Political Science, University of
   Zurich}.
 %Type = Misc
 \bibitem[{{B{\"o}rsen-Zeitung}(2020)}]{boersen2020}
 \bibinfo{author}{{B{\"o}rsen-Zeitung}}, \bibinfo{year}{2020}.
-\newblock \bibinfo{title}{Kurzarbeiterzahl steigt auf rekordhoch}.
+\newblock \bibinfo{title}{{Kurzarbeiterzahl steigt auf Rekordhoch}}.
 \newblock \bibinfo{howpublished}{Reporting Federal Employment Agency
   statistics,
   \url{https://www.boersen-zeitung.de/konjunktur-politik/kurzarbeiterzahl-steigt-auf-rekordhoch}}.
 %Type = Misc
 \bibitem[{{Bundesagentur f{\"u}r Arbeit}(2025)}]{ba2025}
 \bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2025}.
-\newblock \bibinfo{title}{Chancen und risiken am arbeitsmarkt nach
-  personengruppen, deutschland, dezember 2025}.
+\newblock \bibinfo{title}{{Chancen und Risiken am Arbeitsmarkt nach
+  Personengruppen, Deutschland, Dezember 2025}}.
 \newblock \bibinfo{howpublished}{N{\"u}rnberg}.
 %Type = Misc
 \bibitem[{{Bundesagentur f{\"u}r Arbeit}(2026a)}]{ba2026a}
 \bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2026}a.
-\newblock \bibinfo{title}{Arbeitslosigkeit im zeitverlauf}.
+\newblock \bibinfo{title}{{Arbeitslosigkeit im Zeitverlauf}}.
 \newblock \bibinfo{howpublished}{N{\"u}rnberg, reporting month October 2026}.
 %Type = Misc
 \bibitem[{{Bundesagentur f{\"u}r Arbeit}(2026b)}]{ba2026b}
 \bibinfo{author}{{Bundesagentur f{\"u}r Arbeit}}, \bibinfo{year}{2026}b.
-\newblock \bibinfo{title}{Der arbeitsmarkt im jahr 2025: Jahresr{\"u}ckblick}.
+\newblock \bibinfo{title}{{Der Arbeitsmarkt im Jahr 2025:
+  Jahresr{\"u}ckblick}}.
 \newblock \bibinfo{howpublished}{Press release, N{\"u}rnberg, 7 January 2026}.
 %Type = Misc
 \bibitem[{{Bundesagentur f{\"u}r Arbeit}(2026c)}]{ba2026d}
@@ -56,7 +57,7 @@
 \bibitem[{{Bundesministerium f{\"u}r Arbeit und Soziales}(2026)}]{bmas2026}
 \bibinfo{author}{{Bundesministerium f{\"u}r Arbeit und Soziales}},
   \bibinfo{year}{2026}.
-\newblock \bibinfo{title}{Kabinett beschlie{\ss}t arbeitsrechtspaket}.
+\newblock \bibinfo{title}{{Kabinett beschlie{\ss}t Arbeitsrechtspaket}}.
 \newblock \bibinfo{howpublished}{Press release, Berlin, 18 November 2026}.
 %Type = Article
 \bibitem[{Carling et~al.(2001)Carling, Holmlund and Vejsiu}]{carling2001}
@@ -74,19 +75,20 @@
   in advanced economies}.
 \newblock \bibinfo{journal}{Review of Economics and Statistics}
   \bibinfo{volume}{104}, \bibinfo{pages}{1174--1190}.
-\newblock \DOIprefix\doi{10.1162/rest_a_00983}. \bibinfo{note}{replication
-  data: Harvard Dataverse, doi:10.7910/DVN/JCP8CM}.
+\newblock \DOIprefix\doi{10.1162/rest_a_00983}.
+  \bibinfo{note}{doi:10.1162/rest\_a\_00983. Replication data: Harvard
+  Dataverse, doi:10.7910/DVN/JCP8CM}.
 %Type = Misc
 \bibitem[{{Deutscher Bundestag}(2025)}]{datenhandbuch}
 \bibinfo{author}{{Deutscher Bundestag}}, \bibinfo{year}{2025}.
-\newblock \bibinfo{title}{Datenhandbuch zur geschichte des deutschen
-  bundestages}.
+\newblock \bibinfo{title}{{Datenhandbuch zur Geschichte des Deutschen
+  Bundestages}}.
 \newblock \bibinfo{howpublished}{Online edition, Berlin}.
 %Type = Misc
 \bibitem[{{Deutscher Bundestag}(2026)}]{bt7611}
 \bibinfo{author}{{Deutscher Bundestag}}, \bibinfo{year}{2026}.
-\newblock \bibinfo{title}{Antwort der bundesregierung: Aktuelle finanzlage der
-  bundesagentur f{\"u}r arbeit}.
+\newblock \bibinfo{title}{{Antwort der Bundesregierung: Aktuelle Finanzlage der
+  Bundesagentur f{\"u}r Arbeit}}.
 \newblock \bibinfo{howpublished}{Drucksache 21/7611, 12 August 2026}.
 %Type = Misc
 \bibitem[{{Die Bundeswahlleiterin}(2025)}]{bwl2025}
@@ -97,8 +99,8 @@
 \bibitem[{D{\"o}ring and Manow(2024)}]{parlgov2024}
 \bibinfo{author}{D{\"o}ring, H.}, \bibinfo{author}{Manow, P.},
   \bibinfo{year}{2024}.
-\newblock \bibinfo{title}{{ParlGov} 2024 release: Parliaments and governments
-  database}.
+\newblock \bibinfo{title}{{ParlGov 2024 Release: Parliaments and Governments
+  Database}}.
 \newblock \bibinfo{howpublished}{Harvard Dataverse}.
 %Type = Article
 \bibitem[{Drazen and Grilli(1993)}]{drazen1993}
@@ -145,18 +147,16 @@
   Inequality in Deindustrializing Societies}.
 \newblock \bibinfo{publisher}{Oxford University Press},
   \bibinfo{address}{Oxford}.
-%Type = Techreport
+%Type = Misc
 \bibitem[{{European Commission}(2019)}]{ameco2019}
 \bibinfo{author}{{European Commission}}, \bibinfo{year}{2019}.
 \newblock \bibinfo{title}{{AMECO} database, autumn 2019 vintage}.
-\newblock \bibinfo{type}{Technical Report}. European Commission.
-  \bibinfo{address}{Brussels}.
-%Type = Techreport
+\newblock \bibinfo{howpublished}{Brussels}.
+%Type = Misc
 \bibitem[{{European Commission}(2026)}]{ameco2026}
 \bibinfo{author}{{European Commission}}, \bibinfo{year}{2026}.
 \newblock \bibinfo{title}{{AMECO} database, autumn 2026 vintage}.
-\newblock \bibinfo{type}{Technical Report}. European Commission.
-  \bibinfo{address}{Brussels}.
+\newblock \bibinfo{howpublished}{Brussels}.
 %Type = Article
 \bibitem[{Firth(1993)}]{firth1993}
 \bibinfo{author}{Firth, D.}, \bibinfo{year}{1993}.
@@ -166,13 +166,13 @@
 %Type = Misc
 \bibitem[{Fobbe(2026)}]{fobbe2026}
 \bibinfo{author}{Fobbe, S.}, \bibinfo{year}{2026}.
-\newblock \bibinfo{title}{Corpus der plenarprotokolle des deutschen bundestages
-  ({CPP-BT}), version 2026-09-19}.
+\newblock \bibinfo{title}{{Corpus der Plenarprotokolle des Deutschen
+  Bundestages (CPP-BT)}, version 2026-09-19}.
 \newblock \bibinfo{howpublished}{Zenodo, doi:10.5281/zenodo.22844952}.
 %Type = Misc
 \bibitem[{{Forschungsgruppe Wahlen, Mannheim}(2026)}]{fgw2026}
 \bibinfo{author}{{Forschungsgruppe Wahlen, Mannheim}}, \bibinfo{year}{2026}.
-\newblock \bibinfo{title}{Politbarometer 1977--2024 (partielle kumulation)}.
+\newblock \bibinfo{title}{{Politbarometer 1977--2024 (Partielle Kumulation)}}.
 \newblock \bibinfo{howpublished}{GESIS, K{\"o}ln. ZA2391 Datenfile Version
   17.0.0, doi:10.4232/1.14611}.
 %Type = Article
@@ -242,14 +242,19 @@
 \bibitem[{{OECD}(2026a)}]{oecdvac2026}
 \bibinfo{author}{{OECD}}, \bibinfo{year}{2026}a.
 \newblock \bibinfo{title}{Infra-annual registered unemployment and job
-  vacancies (dsd\_olab@df\_oialab\_indic)}.
-\newblock \bibinfo{howpublished}{OECD Data Explorer, accessed 30 November
-  2026}.
-%Type = Techreport
+  vacancies ({DSD\_OLAB@DF\_OIALAB\_INDIC})}.
+\newblock \bibinfo{howpublished}{OECD Data Explorer, accessed November 2026}.
+%Type = Book
 \bibitem[{{OECD}(2026b)}]{oecd2026}
 \bibinfo{author}{{OECD}}, \bibinfo{year}{2026}b.
-\newblock \bibinfo{title}{{OECD} Economic Outlook 119}.
-\newblock \bibinfo{type}{Technical Report}. OECD. \bibinfo{address}{Paris}.
+\newblock \bibinfo{title}{{OECD Economic Outlook 119}}.
+\newblock \bibinfo{publisher}{OECD Publishing}, \bibinfo{address}{Paris}.
+%Type = Misc
+\bibitem[{{OECD}(2026c)}]{oecdepl2026}
+\bibinfo{author}{{OECD}}, \bibinfo{year}{2026}c.
+\newblock \bibinfo{title}{{OECD} indicators of employment protection
+  legislation}.
+\newblock \bibinfo{howpublished}{OECD Data Explorer, accessed November 2026}.
 %Type = Misc
 \bibitem[{{OECD and AIAS}(2025)}]{ictwss2025}
 \bibinfo{author}{{OECD and AIAS}}, \bibinfo{year}{2025}.
@@ -330,8 +335,8 @@
 %Type = Misc
 \bibitem[{Scruggs et~al.(2022)}]{cwep2022}
 \bibinfo{author}{Scruggs, L.}, et~al., \bibinfo{year}{2022}.
-\newblock \bibinfo{title}{Comparative welfare entitlements project ({CWEP}),
-  global 2022\_12}.
+\newblock \bibinfo{title}{{Comparative Welfare Entitlements Project (CWEP),
+  Global 2022\_12}}.
 \newblock \bibinfo{howpublished}{Harvard Dataverse, doi:10.7910/DVN/HAJU6U}.
 %Type = Book
 \bibitem[{Streeck(2009)}]{streeck2009}

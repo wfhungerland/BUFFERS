@@ -34,6 +34,11 @@ def main():
     t.loc[t.id == "v3-2003-04", ["target", "direction", "year"]] = ["core", "cut", 2005]
     b, se, n, k = f(r.outcome(t, "core", ["cut", "deregulation"]), ["du3"])
     L.append(f"- Hartz IV as core cut in 2005: {fmt(b, se, ['du3'])} (cut years {k})")
+    # 1989 resettlers' act coded as a core cut
+    t = it.copy()
+    t.loc[t.id == "v3-1989-03", "target"] = "core"
+    b, se, n, k = f(r.outcome(t, "core", ["cut", "deregulation"]), ["du3"])
+    L.append(f"- 1989 Resettlers' Integration Act as core cut: {fmt(b, se, ['du3'])} (cut years {k})")
     # output gap
     gap = og.ameco("AVGDGP")
     s["gapfall3"] = [gap.get(yy - 3, np.nan) - gap.get(yy, np.nan) for yy in s.index]

@@ -3,6 +3,7 @@
 - Permutation, difference in mean du3 (cut minus other years): +1.57; iid p = 0.003; circular p = 0.052 (58 shifts)
 - Share of years with du3 > 0: 53 % (31 of 59); cut years with du3 > 0: 10 of 13
 - Hartz IV as core cut in 2005: du3 +0.53 (0.20) (cut years 14)
+- 1989 Resettlers' Integration Act as core cut: du3 +0.41 (0.18) (cut years 14)
 - Output gap: gapfall3 +0.19 (0.12) (N 59)
 - Output gap: du3 +0.45 (0.24); gapfall3 +0.02 (0.17) (N 59)
 - Window ending t-1: du3l +0.22 (0.17) (N 58)
