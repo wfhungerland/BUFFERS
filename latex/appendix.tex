@@ -121,6 +121,34 @@ Mean of outcome (\%) & 6.1 & 4.2 \\
 
 \paragraph{Election design.} For each general election (CPDS election dates), the three calendar years before and after the election year form a window; the election year is dropped. Stacked difference-in-differences with window and calendar-year fixed effects and the three-year rise in unemployment; standard errors clustered by country. Coefficient on post-election $\times$ gain in the radical-right vote share: IMF core liberalisation $-0.98$ (0.23), 291 windows, 1,543 observations; OECD index falls $-0.76$ (0.25), 232 windows, 1,235 observations. Event study relative to the year before the election, IMF indicator: $+0.25$ (0.54) three years before, $-0.25$ (0.61) two years before, $-1.00$ (0.65), $-1.13$ (0.63) and $-0.79$ (0.54) one to three years after; OECD index: $-0.17$ (0.52), $+0.24$ (0.48), $-0.76$ (0.44), $-0.76$ (0.42), $-0.66$ (0.39). Placebo with gains of the radical left: $+0.16$ (0.62) and $-0.48$ (0.60). Windows with a radical-right gain of at least three points (39 and 41): mean outcome 9.4 percent before and 3.2 percent after (IMF), 5.2 and 1.7 percent (OECD index); other windows 5.6 and 5.9 percent, 4.6 and 5.0 percent.
 
+\begin{table}[h]
+\centering
+\caption{Election design: robustness}\label{tab:election}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & IMF core liberalisation & OECD index falls \\
+\midrule
+Baseline & $-0.98$ (0.23) & $-0.76$ (0.25) \\
++ output gap and net migration & $-1.00$ (0.29) & $-1.02$ (0.31) \\
+Without 2015--17 & $-0.98$ (0.23) & $-0.76$ (0.32) \\
+Without year fixed effects & $-0.86$ (0.21) & $-0.73$ (0.24) \\
+Without one country (range) & $-1.11$ to $-0.90$ & $-0.85$ to $-0.61$ \\
+Randomisation inference, $p$ & 0.003 & 0.010 \\
+Wild-cluster bootstrap, $p$ & 0.003 & 0.003 \\
+Gain of more than 6 points (vs losses) & $-13.2$ (4.2) & $-13.1$ (5.0) \\
+Windows / observations & 291 / 1,543 & 232 / 1,235 \\
+\bottomrule
+\end{tabular}
+\tablenote{Coefficient on post-election $\times$ gain in the radical-right vote share, percentage points per point; window and year fixed effects; standard errors clustered by country. Net migration as percent of population and the output gap from \citet{ameco2026}, yearly. The IMF data end in 2013, so dropping 2015--17 changes only the OECD sample. Randomisation inference: 300 reshuffles of gains across elections within countries. Wild-cluster bootstrap: 299 Rademacher draws, 21 clusters. Gain bins: by gain of 0--1, 1--3, 3--6 and more than 6 points, IMF $-1.5$, $+1.5$, $-7.4$, $-13.2$; OECD index $-7.5$, $-5.9$, $-7.4$, $-13.1$.}
+\end{table}
+
+\paragraph{Varieties of capitalism.} Post-2005 interaction with the rise in unemployment by group, country and decade fixed effects: IMF indicator, coordinated economies (Austria, Belgium, Denmark, Finland, Germany, Japan, the Netherlands, Norway, Sweden, Switzerland) $+3.31$ (2.73), liberal economies (Australia, Canada, Ireland, New Zealand, the United Kingdom, the United States) $-2.02$ (1.96), Mediterranean economies $-0.48$ (1.63); OECD index $-0.29$ (0.92), $-0.32$ (0.40) and $+0.76$ (1.11).
+
+\paragraph{Fiscal space.} The long-term interest rate minus nominal GDP growth \citep{ameco2026}, three-year mean to the previous year: Germany $+3.8$ points in 1985, $+2.7$ in 2003, $-2.2$ in 2016 and $-3.6$ in 2025. German annual model: $+0.06$ (0.12) next to the rise in unemployment (0.45, s.e. 0.20); out of sample 2005--26 it lowers the expected number of core-cut years from 4.44 to 4.28. Panel: $-0.02$ (0.29) for the IMF indicator and $+0.06$ (0.35) for the OECD index, percentage points per point, country and year fixed effects.
+
+\paragraph{Outlook.} Expected core-cut years in 2026--28 under the annual model fitted on 1968--2004, and under the model for all years with a post-2005 indicator: unemployment flat at the 2025 level, 0.81 and 0.25 (probability of at least one, 0.61 and 0.23); a rise of one point by 2028, 0.98 and 0.31 (0.69 and 0.28); a rise of three points, 1.36 and 0.47 (0.84 and 0.40).
+
 \paragraph{Feedback.} Change in the fringe vote share from the year before a liberalisation, country and year fixed effects: radical right $+0.87$ (0.46) four years before, $-0.51$ (0.23) in the year, $+2.44$ (1.02) six years after (IMF indicator); radical left $+0.26$ (0.84) six years after. The movement before liberalisations rules out a clean reading of the later gain as a backlash.
 
 \paragraph{Bargaining coverage.} Adjusted bargaining coverage from \citet{cpds2022}, based on the OECD/AIAS ICTWSS database \citep{ictwss2025}, interpolated within countries. Interaction of the rise in unemployment with coverage in the previous year, for falls of the OECD index: $+0.029$ (0.008) percentage points per point of coverage; with union density and its interaction added, $+0.037$ (0.007), while the density interaction is $-0.030$ (0.010); with coverage five years earlier $+0.021$ (0.008); within countries (deviation from the country mean) $+0.034$ (0.014). Coverage does not change significantly in the six years after a liberalisation. For the IMF indicator the interaction is $+0.004$ (0.021). With coverage not interpolated (fewer observations), the effect of a one-point rise in unemployment on falls of the OECD index is 1.7 to 2.1 percentage points at 85 percent coverage and 0.8 to 1.1 at 55 percent, and the IMF interaction is $+0.03$ to $+0.04$ (0.01 to 0.02).
