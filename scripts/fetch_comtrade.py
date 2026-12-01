@@ -24,15 +24,20 @@ def get(rep, years):
     return []
 
 
-rows = []
-for iso, reps in CODES.items():
-    for rep in reps:
-        for i in range(0, len(YEARS), 12):
-            for x in get(rep, YEARS[i:i + 12]):
-                if x.get("customsCode") == "C00" and str(x.get("motCode")) == "0" and x.get("partner2Code") == 0:
-                    rows.append({"country": iso, "reporter": rep, "year": x["refYear"], "partner": x["partnerCode"], "value": x["primaryValue"]})
-            time.sleep(1.2)
-df = pd.DataFrame(rows)
-p = df.pivot_table(index=["country", "year"], columns="partner", values="value", aggfunc="sum").rename(columns={0: "imports_world_usd", 156: "imports_china_usd"}).reset_index()
-p.to_csv("coding/china_imports.csv", index=False)
-print(p.groupby("country").year.agg(["min", "max", "count"]).to_string())
+def main():
+    rows = []
+    for iso, reps in CODES.items():
+        for rep in reps:
+            for i in range(0, len(YEARS), 12):
+                for x in get(rep, YEARS[i:i + 12]):
+                    if x.get("customsCode") == "C00" and str(x.get("motCode")) == "0" and x.get("partner2Code") == 0:
+                        rows.append({"country": iso, "reporter": rep, "year": x["refYear"], "partner": x["partnerCode"], "value": x["primaryValue"]})
+                time.sleep(1.2)
+    df = pd.DataFrame(rows)
+    p = df.pivot_table(index=["country", "year"], columns="partner", values="value", aggfunc="sum").rename(columns={0: "imports_world_usd", 156: "imports_china_usd"}).reset_index()
+    p.to_csv("coding/china_imports.csv", index=False)
+    print(p.groupby("country").year.agg(["min", "max", "count"]).to_string())
+
+
+if __name__ == "__main__":
+    main()
