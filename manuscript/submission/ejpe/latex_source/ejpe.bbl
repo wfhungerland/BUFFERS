@@ -1,4 +1,4 @@
-\begin{thebibliography}{65}
+\begin{thebibliography}{66}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -241,6 +241,14 @@
   {S}tates}.
 \newblock \bibinfo{journal}{American Political Science Review}
   \bibinfo{volume}{98}, \bibinfo{pages}{243--260}.
+%Type = Book
+\bibitem[{Hall and Soskice(2001)}]{hall2001}
+\bibinfo{editor}{Hall, P.A.}, \bibinfo{editor}{Soskice, D.} (Eds.),
+  \bibinfo{year}{2001}.
+\newblock \bibinfo{title}{Varieties of Capitalism: The Institutional
+  Foundations of Comparative Advantage}.
+\newblock \bibinfo{publisher}{Oxford University Press},
+  \bibinfo{address}{Oxford}.
 %Type = Article
 \bibitem[{Hassel(2014)}]{hassel2014}
 \bibinfo{author}{Hassel, A.}, \bibinfo{year}{2014}.
