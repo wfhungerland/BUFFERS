@@ -23,7 +23,7 @@
 |---|---|---|---|
 | Low unemployment (monthly predetermined logit) | 0.002 | 0.016 | 0.009 |
 | Post-Hartz correction (share of cutting laws after 2005) | 0.012 | 0.085 | 0.030 |
-| Radical right (election design, randomisation inference) | 0.003 | 0.024 | 0.010 |
+| Radical right (election design, OECD index, randomisation inference) | 0.010 | 0.080 | 0.030 |
 | Bargaining coverage (OECD index interaction) | 0.000 | 0.003 | 0.003 |
 | Labour scarcity (German annual model) | 0.439 | 1.000 | 0.732 |
 | Shift to the margin (Fisher test of margin-cut years) | 0.783 | 1.000 | 0.870 |

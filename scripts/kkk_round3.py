@@ -72,7 +72,7 @@ def main():
     zz = x.dropna(subset=["du3"])
     bb, se, _ = firth(zz.cut.values, np.column_stack([np.ones(len(zz)), zz.du3, zz.post]))
     rows.append(("Post-Hartz correction (share of cutting laws after 2005)", 2 * stats.norm.sf(abs(bb[2] / se[2]))))
-    rows.append(("Radical right (election design, randomisation inference)", 0.003))
+    rows.append(("Radical right (election design, OECD index, randomisation inference)", 0.010))
     rows.append(("Bargaining coverage (OECD index interaction)", 2 * stats.norm.sf(0.029 / 0.008)))
     rows.append(("Labour scarcity (German annual model)", 2 * stats.norm.sf(0.571 / 0.738)))
     yc = r.outcome(it, "core", ["cut", "deregulation"]); ym = r.outcome(it, "margin", ["cut", "deregulation"])
