@@ -48,7 +48,7 @@ bash run_all.sh
 | 7 | `politbarometer.py`, `insider_fear.py` (need GESIS file) | Figures 4–5, insider test |
 | 8 | `plenum_attention.py`, `plenum_topics.py`, `plenum_breaks.py`, `plenum_kwic.py` (need CPP-BT) | Figure 6, appendix C |
 | 9 | `figures_v5.py` | All other figures |
-| 10 | `fetch_comtrade.py` (optional, refreshes `coding/china_imports.csv`), `fetch_comtrade_hs2.py` (HS chapters, World Bank GDP), `trade_tests.py`, `trade_iv.py`, `kkk_round3.py`, `kkk_round4.py`, `kkk_round5.py` | Trade channel, reversion checks, table of primary tests |
+| 10 | `fetch_comtrade.py` (optional, refreshes `coding/china_imports.csv`), `fetch_comtrade_hs2.py` (HS chapters, World Bank GDP), `trade_tests.py`, `trade_iv.py`, `kkk_round3.py`, `kkk_round4.py`, `kkk_round5.py`, `kkk_round6.py` | Trade channel, reversion checks, table of primary tests |
 | 11 | `human_check.py score` | Agreement with the blind human coder (once the sheet is filled in) |
 
 Then build the paper: `cd latex && pdflatex wp && bibtex wp && pdflatex wp && pdflatex wp`.

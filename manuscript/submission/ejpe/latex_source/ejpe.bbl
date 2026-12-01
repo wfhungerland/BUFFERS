@@ -1,4 +1,4 @@
-\begin{thebibliography}{66}
+\begin{thebibliography}{67}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -33,6 +33,13 @@
 \newblock \bibinfo{title}{{Comparative Political Data Set} 1960--2020}.
 \newblock \bibinfo{howpublished}{Department of Political Science, University of
   Zurich}.
+%Type = Article
+\bibitem[{Arzheimer(2015)}]{arzheimer2015}
+\bibinfo{author}{Arzheimer, K.}, \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{The {AfD}: Finally a successful right-wing populist
+  {E}urosceptic party for {G}ermany?}
+\newblock \bibinfo{journal}{West European Politics} \bibinfo{volume}{38},
+  \bibinfo{pages}{535--556}.
 %Type = Misc
 \bibitem[{{B{\"o}rsen-Zeitung}(2020)}]{boersen2020}
 \bibinfo{author}{{B{\"o}rsen-Zeitung}}, \bibinfo{year}{2020}.

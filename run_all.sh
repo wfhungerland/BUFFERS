@@ -18,5 +18,6 @@ run kkk_round3.py
 run trade_iv.py
 run kkk_round4.py
 run kkk_round5.py
+run kkk_round6.py
 run figures_v5.py
 echo "done"
