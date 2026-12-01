@@ -125,7 +125,7 @@ Mean of outcome (\%) & 6.1 & 4.2 \\
 \centering
 \caption{Election design: robustness}\label{tab:election}
 \footnotesize
-\begin{tabular}{@{}lcc@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{6.0cm}cc@{}}
 \toprule
  & IMF core liberalisation & OECD index falls \\
 \midrule
@@ -133,6 +133,8 @@ Baseline & $-0.98$ (0.23) & $-0.76$ (0.25) \\
 + output gap and net migration & $-1.00$ (0.29) & $-1.02$ (0.31) \\
 Without 2015--17 & $-0.98$ (0.23) & $-0.76$ (0.32) \\
 Without year fixed effects & $-0.86$ (0.21) & $-0.73$ (0.24) \\
++ left cabinet share & $-1.04$ (0.24) & $-0.78$ (0.24) \\
+Without radical-right government windows & $-0.93$ (0.29) & $-0.78$ (0.35) \\
 Without one country (range) & $-1.11$ to $-0.90$ & $-0.85$ to $-0.61$ \\
 Randomisation inference, $p$ & 0.003 & 0.010 \\
 Wild-cluster bootstrap, $p$ & 0.003 & 0.003 \\
@@ -140,7 +142,7 @@ Gain of more than 6 points (vs losses) & $-13.2$ (4.2) & $-13.1$ (5.0) \\
 Windows / observations & 291 / 1,543 & 232 / 1,235 \\
 \bottomrule
 \end{tabular}
-\tablenote{Coefficient on post-election $\times$ gain in the radical-right vote share, percentage points per point; window and year fixed effects; standard errors clustered by country. Net migration as percent of population and the output gap from \citet{ameco2026}, yearly. The IMF data end in 2013, so dropping 2015--17 changes only the OECD sample. Randomisation inference: 300 reshuffles of gains across elections within countries. Wild-cluster bootstrap: 299 Rademacher draws, 21 clusters. Gain bins: by gain of 0--1, 1--3, 3--6 and more than 6 points, IMF $-1.5$, $+1.5$, $-7.4$, $-13.2$; OECD index $-7.5$, $-5.9$, $-7.4$, $-13.1$.}
+\tablenote{Coefficient on post-election $\times$ gain in the radical-right vote share, percentage points per point; window and year fixed effects; standard errors clustered by country. Net migration as percent of population and the output gap from \citet{ameco2026}, yearly. The IMF data end in 2013, so dropping 2015--17 changes only the OECD sample. Randomisation inference: 300 reshuffles of gains across elections within countries. Wild-cluster bootstrap: 299 Rademacher draws, 21 clusters. Excluded government windows: Austria 1999, 2017; Denmark 2001, 2005, 2007, 2015; Finland 2015; Greece 2015; Italy 1994, 2001, 2008, 2018; the Netherlands 2002, 2010; Norway 2013, 2017. Other outcomes (IMF and CWEP, same design): IMF regular employment protection $-0.53$ (0.24), IMF unemployment benefits $-0.45$ (0.25), CWEP benefit replacement rate falls $-0.31$ (0.19), pension replacement rate falls $+0.38$ (0.31), sick-pay replacement rate falls $+0.08$ (0.36). Gain bins: by gain of 0--1, 1--3, 3--6 and more than 6 points, IMF $-1.5$, $+1.5$, $-7.4$, $-13.2$; OECD index $-7.5$, $-5.9$, $-7.4$, $-13.1$.}
 \end{table}
 
 \paragraph{Varieties of capitalism.} Post-2005 interaction with the rise in unemployment by group, country and decade fixed effects: IMF indicator, coordinated economies (Austria, Belgium, Denmark, Finland, Germany, Japan, the Netherlands, Norway, Sweden, Switzerland) $+3.31$ (2.73), liberal economies (Australia, Canada, Ireland, New Zealand, the United Kingdom, the United States) $-2.02$ (1.96), Mediterranean economies $-0.48$ (1.63); OECD index $-0.29$ (0.92), $-0.32$ (0.40) and $+0.76$ (1.11).
@@ -148,6 +150,28 @@ Windows / observations & 291 / 1,543 & 232 / 1,235 \\
 \paragraph{Fiscal space.} The long-term interest rate minus nominal GDP growth \citep{ameco2026}, three-year mean to the previous year: Germany $+3.8$ points in 1985, $+2.7$ in 2003, $-2.2$ in 2016 and $-3.6$ in 2025. German annual model: $+0.06$ (0.12) next to the rise in unemployment (0.45, s.e. 0.20); out of sample 2005--26 it lowers the expected number of core-cut years from 4.44 to 4.28. Panel: $-0.02$ (0.29) for the IMF indicator and $+0.06$ (0.35) for the OECD index, percentage points per point, country and year fixed effects.
 
 \paragraph{Outlook.} Expected core-cut years in 2026--28 under the annual model fitted on 1968--2004, and under the model for all years with a post-2005 indicator: unemployment flat at the 2025 level, 0.81 and 0.25 (probability of at least one, 0.61 and 0.23); a rise of one point by 2028, 0.98 and 0.31 (0.69 and 0.28); a rise of three points, 1.36 and 0.47 (0.84 and 0.40).
+
+\begin{table}[h]
+\centering
+\caption{Primary tests of the nine testable candidates}\label{tab:tests}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{7.6cm}ccc@{}}
+\toprule
+Candidate and primary test & $p$ & Holm & BH \\
+\midrule
+Low unemployment: monthly predetermined logit & 0.002 & 0.014 & 0.008 \\
+Correction after Hartz: share of cutting laws after 2005 & 0.012 & 0.073 & 0.027 \\
+Radical right: election design, randomisation inference & 0.003 & 0.021 & 0.009 \\
+Bargaining coverage: interaction, OECD index & 0.000 & 0.003 & 0.003 \\
+Labour scarcity: vacancies per unemployed, German model & 0.439 & 1.000 & 0.790 \\
+Shift to the margin: margin-cut years before and after 2005 & 0.783 & 1.000 & 0.880 \\
+Left Party veto: radical-left vote share, panel & 0.769 & 1.000 & 0.880 \\
+Fiscal space: $r-g$, German model & 0.617 & 1.000 & 0.880 \\
+Coordinated-market equilibrium: post-2005 interaction, coordinated minus liberal & 0.976 & 1.000 & 0.976 \\
+\bottomrule
+\end{tabular}
+\tablenote{One primary test per candidate, chosen as the main test reported in section~\ref{sec:why}. BH: Benjamini--Hochberg. All other estimates are robustness checks. Scripts and results for every test are in the replication package.}
+\end{table}
 
 \paragraph{Feedback.} Change in the fringe vote share from the year before a liberalisation, country and year fixed effects: radical right $+0.87$ (0.46) four years before, $-0.51$ (0.23) in the year, $+2.44$ (1.02) six years after (IMF indicator); radical left $+0.26$ (0.84) six years after. The movement before liberalisations rules out a clean reading of the later gain as a backlash.
 
