@@ -4,16 +4,16 @@
 
 ba_bal: mean balance as share of expenditure in t-1 and t-2; ba_def: deficit in t-1 or t-2.
 
-- ba_bal -3.91 (2.79) (N 54, cut years 13)
-- ba_def +0.40 (0.80) (N 59, cut years 13)
-- du3 +0.46 (0.23); ba_bal +0.24 (3.44) (N 54, cut years 13)
-- du3 +0.50 (0.21); ba_def -0.35 (0.89) (N 59, cut years 13)
-- du3 +0.36 (0.22); ba_def -0.24 (1.11); ddebt3 -0.02 (0.08); maastricht +1.80 (0.97) (N 53, cut years 13)
+- ba_bal -4.09 (2.81) (N 55, cut years 13)
+- ba_def +0.28 (0.81) (N 59, cut years 13)
+- du3 +0.45 (0.23); ba_bal -0.05 (3.46) (N 55, cut years 13)
+- du3 +0.52 (0.22); ba_def -0.61 (0.92) (N 59, cut years 13)
+- du3 +0.38 (0.22); ba_def -0.53 (1.09); ddebt3 -0.02 (0.07); maastricht +1.81 (0.97) (N 53, cut years 13)
 
 Cross-tab of cut years (share of years with a core cut):
 
-- unemployment rose, fund in deficit: 10 of 28
-- unemployment rose, fund not in deficit: 0 of 3
+- unemployment rose, fund in deficit: 10 of 29
+- unemployment rose, fund not in deficit: 0 of 2
 - unemployment did not rise, fund in deficit: 1 of 18
 - unemployment did not rise, fund not in deficit: 2 of 10
 
@@ -30,7 +30,7 @@ Share = (E_pre - E_actual) / (E_pre - observed); E_pre: expected cut years if 20
 |---|---|---|---|---|---|
 | Baseline: du3 | 4.7 | 7.3 | 1 | 0.40 | 22 |
 | du3 + fiscal controls | 4.9 | 8.6 | 1 | 0.49 | 22 |
-| du3 + fund deficit | 7.4 | 7.3 | 1 | -0.01 | 22 |
+| du3 + fund deficit | 7.0 | 7.3 | 1 | 0.04 | 22 |
 | du2 | 4.5 | 7.2 | 1 | 0.44 | 22 |
 | du4 | 4.8 | 7.3 | 1 | 0.39 | 22 |
 | ILO rate, 3 years | 4.2 | 7.3 | 1 | 0.49 | 22 |
