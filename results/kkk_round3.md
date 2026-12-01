@@ -17,16 +17,17 @@
 - OECD index falls, + left cabinet share (yearly): -0.78 (0.24), obs 1235
 - OECD index falls, without windows after which the radical right joined or supported government: -0.78 (0.35), windows 216
 
-## 3. Primary tests of the nine testable candidates
+## 3. Primary tests of the ten testable candidates
 
 | Candidate | p | Holm | Benjamini-Hochberg |
 |---|---|---|---|
-| Low unemployment (monthly predetermined logit) | 0.002 | 0.014 | 0.008 |
-| Post-Hartz correction (share of cutting laws after 2005) | 0.012 | 0.073 | 0.027 |
-| Radical right (election design, randomisation inference) | 0.003 | 0.021 | 0.009 |
+| Low unemployment (monthly predetermined logit) | 0.002 | 0.016 | 0.009 |
+| Post-Hartz correction (share of cutting laws after 2005) | 0.012 | 0.085 | 0.030 |
+| Radical right (election design, randomisation inference) | 0.003 | 0.024 | 0.010 |
 | Bargaining coverage (OECD index interaction) | 0.000 | 0.003 | 0.003 |
-| Labour scarcity (German annual model) | 0.439 | 1.000 | 0.790 |
-| Shift to the margin (Fisher test of margin-cut years) | 0.783 | 1.000 | 0.880 |
-| Left Party veto (radical-left share, panel) | 0.769 | 1.000 | 0.880 |
-| Fiscal space (r - g, German annual model) | 0.617 | 1.000 | 0.880 |
+| Labour scarcity (German annual model) | 0.439 | 1.000 | 0.732 |
+| Shift to the margin (Fisher test of margin-cut years) | 0.783 | 1.000 | 0.870 |
+| Left Party veto (radical-left share, panel) | 0.769 | 1.000 | 0.870 |
+| Fiscal space (r - g, German annual model) | 0.617 | 1.000 | 0.870 |
 | Coordinated-market equilibrium (CME minus LME interaction, OECD index) | 0.976 | 1.000 | 0.976 |
+| Trade compensation (3-year rise in China import share, IMF indicator; scripts/trade_tests.py) | 0.020 | 0.119 | 0.040 |

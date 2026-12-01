@@ -82,6 +82,7 @@ def main():
     rows.append(("Left Party veto (radical-left share, panel)", 2 * stats.norm.sf(0.05 / 0.17)))
     rows.append(("Fiscal space (r - g, German annual model)", 2 * stats.norm.sf(0.06 / 0.12)))
     rows.append(("Coordinated-market equilibrium (CME minus LME interaction, OECD index)", 2 * stats.norm.sf(abs(-0.29 + 0.32) / np.hypot(0.92, 0.40))))
+    rows.append(("Trade compensation (3-year rise in China import share, IMF indicator; scripts/trade_tests.py)", 2 * stats.norm.sf(3.40 / 1.46)))
     df = pd.DataFrame(rows, columns=["test", "p"])
     m = len(df)
     order = df.p.sort_values().index
@@ -93,7 +94,7 @@ def main():
     bhr = (df.p * m / ranks).clip(upper=1)
     bh[order] = np.minimum.accumulate(bhr[order][::-1])[::-1]
     df["holm"] = holm; df["bh"] = bh
-    L += ["", "## 3. Primary tests of the nine testable candidates", "", "| Candidate | p | Holm | Benjamini-Hochberg |", "|---|---|---|---|"]
+    L += ["", "## 3. Primary tests of the ten testable candidates", "", "| Candidate | p | Holm | Benjamini-Hochberg |", "|---|---|---|---|"]
     for _, rr in df.iterrows():
         L.append(f"| {rr.test} | {rr.p:.3f} | {rr.holm:.3f} | {rr.bh:.3f} |")
     open("results/kkk_round3.md", "w", encoding="utf-8").write("\n".join(L) + "\n")

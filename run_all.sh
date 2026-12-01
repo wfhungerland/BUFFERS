@@ -13,5 +13,7 @@ run xc_analysis.py
 run saturation.py
 if [ -f data/raw/gesis/ZA2391_v17-0-0.dta ]; then run politbarometer.py; run insider_fear.py; else echo "skip survey (GESIS file missing)"; fi
 if [ -d data/raw/cppbt ]; then for s in plenum_attention plenum_topics plenum_breaks plenum_kwic; do run $s.py; done; else echo "skip parliament (CPP-BT missing)"; fi
+run trade_tests.py
+run kkk_round3.py
 run figures_v5.py
 echo "done"

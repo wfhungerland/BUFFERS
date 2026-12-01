@@ -153,25 +153,28 @@ Windows / observations & 291 / 1,543 & 232 / 1,235 \\
 
 \begin{table}[h]
 \centering
-\caption{Primary tests of the nine testable candidates}\label{tab:tests}
+\caption{Primary tests of the ten testable candidates}\label{tab:tests}
 \footnotesize
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{7.6cm}ccc@{}}
 \toprule
 Candidate and primary test & $p$ & Holm & BH \\
 \midrule
-Low unemployment: monthly predetermined logit & 0.002 & 0.014 & 0.008 \\
-Correction after Hartz: share of cutting laws after 2005 & 0.012 & 0.073 & 0.027 \\
-Radical right: election design, randomisation inference & 0.003 & 0.021 & 0.009 \\
+Low unemployment: monthly predetermined logit & 0.002 & 0.016 & 0.009 \\
+Correction after Hartz: share of cutting laws after 2005 & 0.012 & 0.085 & 0.030 \\
+Radical right: election design, randomisation inference & 0.003 & 0.024 & 0.010 \\
 Bargaining coverage: interaction, OECD index & 0.000 & 0.003 & 0.003 \\
-Labour scarcity: vacancies per unemployed, German model & 0.439 & 1.000 & 0.790 \\
-Shift to the margin: margin-cut years before and after 2005 & 0.783 & 1.000 & 0.880 \\
-Left Party veto: radical-left vote share, panel & 0.769 & 1.000 & 0.880 \\
-Fiscal space: $r-g$, German model & 0.617 & 1.000 & 0.880 \\
+Labour scarcity: vacancies per unemployed, German model & 0.439 & 1.000 & 0.732 \\
+Shift to the margin: margin-cut years before and after 2005 & 0.783 & 1.000 & 0.870 \\
+Left Party veto: radical-left vote share, panel & 0.769 & 1.000 & 0.870 \\
+Fiscal space: $r-g$, German model & 0.617 & 1.000 & 0.870 \\
 Coordinated-market equilibrium: post-2005 interaction, coordinated minus liberal & 0.976 & 1.000 & 0.976 \\
+Trade compensation: 3-year rise in the China import share, IMF indicator & 0.020 & 0.119 & 0.040 \\
 \bottomrule
 \end{tabular}
 \tablenote{One primary test per candidate, chosen as the main test reported in section~\ref{sec:why}. BH: Benjamini--Hochberg. All other estimates are robustness checks. Scripts and results for every test are in the replication package.}
 \end{table}
+
+\paragraph{Trade.} China import share: imports from China in percent of total imports, UN Comtrade, HS classification, from 1988 \citep{comtrade2026}. Germany 2.4 percent (1995), 3.4 (2000), 6.5 (2005), 9.8 (2010), 9.8 (2015), 11.5 (2020), 12.5 (2024). Panel, country and year fixed effects, next to the three-year rise in unemployment: three-year rise in the share $-3.40$ (1.46) for the IMF indicator (1991--2013) and $-1.82$ (1.01) for falls of the OECD index (1991--2020), percentage points per point; lagged level $+0.88$ (0.51) and $-0.23$ (0.34). Election design from 1991 with the three-year rise as control: radical-right gain $-1.01$ (0.34) and $-0.74$ (0.28), against $-1.02$ (0.34) and $-0.73$ (0.28) without it; with the rise in the share over the window interacted with the post period, $-0.94$ (0.28) and $-0.70$ (0.33). Radical-right gain at 165 national elections on the three-year rise in the share: $-0.19$ (0.54) points per point.
 
 \paragraph{Feedback.} Change in the fringe vote share from the year before a liberalisation, country and year fixed effects: radical right $+0.87$ (0.46) four years before, $-0.51$ (0.23) in the year, $+2.44$ (1.02) six years after (IMF indicator); radical left $+0.26$ (0.84) six years after. The movement before liberalisations rules out a clean reading of the later gain as a backlash.
 
