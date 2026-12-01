@@ -94,11 +94,12 @@ def main():
             fe = pd.get_dummies(z.country, prefix="c", drop_first=True).astype(float).join(pd.get_dummies(z.year, prefix="y", drop_first=True).astype(float))
             X = pd.concat([pd.Series(1.0, index=z.index, name="const"), z[["du3"]], fe], axis=1)
             m = IV2SLS(z[y], pd.concat([X, z[[v]]], axis=1), None, None).fit(cov_type="clustered", clusters=pd.factorize(z.country)[0])
-            sd = sd_within(z, v)
+            sd = sd_within(z.reset_index(drop=True), v)
             L.append(f"- OLS, {lab}: {100 * m.params[v]:+.2f} ({100 * m.std_errors[v]:.2f}) pp per unit; per within-SD ({sd:.2f}): {100 * m.params[v] * sd:+.2f} pp; N {len(z)}")
             if v in ("dgross", "dnet"):
                 zz = z.dropna(subset=["z"])
                 fe2 = fe.loc[zz.index]
+                fe2 = fe2.loc[:, fe2.sum() > 0]
                 X2 = pd.concat([pd.Series(1.0, index=zz.index, name="const"), zz[["du3"]], fe2], axis=1)
                 fs = IV2SLS(zz[v], pd.concat([X2, zz[["z"]]], axis=1), None, None).fit(cov_type="clustered", clusters=pd.factorize(zz.country)[0])
                 iv = IV2SLS(zz[y], X2, zz[[v]], zz[["z"]]).fit(cov_type="clustered", clusters=pd.factorize(zz.country)[0])
