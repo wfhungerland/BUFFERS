@@ -56,7 +56,12 @@ def make():
 
 
 def score():
-    h = pd.read_csv(SHEET, encoding="utf-8-sig")
+    import os
+    xl = SHEET.replace(".csv", ".xlsx")
+    if os.path.exists(xl) and pd.read_excel(xl).iloc[:, 6].notna().any():
+        h = pd.read_excel(xl)
+    else:
+        h = pd.read_csv(SHEET, encoding="utf-8-sig")
     h.columns = ["id", "year", "law", "what", "src", "target_h", "dir_h", "size_h", "comment"]
     h = h[h.dir_h.notna()]
     it = r.items().set_index("id")
