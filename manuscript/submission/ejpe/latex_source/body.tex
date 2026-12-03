@@ -98,7 +98,7 @@ It cuts if the gain from cutting exceeds the political price:
 where $\Lambda$ is the logistic function, $\Delta u_t$ the rise in unemployment, $F_t$ fiscal stress that is not due to unemployment, and $R_t$ the strength of parties that compete for the votes of protected employees.
 The gain from cutting rises with unemployment where the cost of an institution rises with it, above all unemployment insurance: $\beta_k>0$.
 For dismissal protection only the justification of saving jobs links the gain to unemployment, and the data show little of that link (section~\ref{sec:rr}).
-The gain does not rise with unemployment for rules that protect outsiders, whose cost and resistance depend little on the cycle and whose cuts need no occasion: $\beta_k\approx0$ at the margin, with a low fixed price, so $\alpha_k$ is high relative to $\beta_k$.
+The gain does not rise with unemployment for rules that protect outsiders. Their cost and resistance depend little on the cycle, so their cuts need no occasion. At the margin, $\beta_k\approx0$ and the fixed price is low, so $\alpha_k$ is high relative to $\beta_k$.
 The price $\gamma_k R_t$ is highest for protections that insiders hold while in work.
 The model yields five predictions:
 \begin{enumerate}
@@ -113,7 +113,8 @@ With thirteen core-cut years, the data cannot separate $\Delta u_t$ from $F_t$ (
 
 \section{Data}\label{sec:data}
 
-\paragraph{German legislation.} I searched the Bundestag's legislative records and plenary protocols year by year from 1965 to 2026 for federal laws in ten areas: the four core areas, statutory pensions, atypical work, minimum income support, active labour-market policy, the minimum wage and codetermination.
+\paragraph{German legislation.} I searched the Bundestag's legislative records and plenary protocols year by year from 1965 to 2026 for federal laws in ten areas.
+They are the four core areas, statutory pensions, atypical work, minimum income support, active labour-market policy, the minimum wage and codetermination.
 The search did not use unemployment or output data.
 It found 166 laws; a recall check added two, giving 168, 167 of them with a known date of passage.
 Each law is coded for direction (cut, expansion, mixed, deregulation, re-regulation), size (minor, moderate, major) and the motive stated in the bill's explanatory memorandum.
@@ -124,7 +125,11 @@ Both codings were prepared with an AI assistant under a written protocol, so the
 The estimation sample starts in 1968 because it uses three-year changes in unemployment.
 
 \paragraph{OECD panel.} The panel covers 21 OECD countries: Australia, Austria, Belgium, Canada, Denmark, Finland, France, Germany, Greece, Ireland, Italy, Japan, the Netherlands, New Zealand, Norway, Portugal, Spain, Sweden, Switzerland, the United Kingdom and the United States.
-I use three reform measures: the IMF database of major reforms \citep{duval2018}, which records liberalisations and reversals of employment protection and unemployment benefits for 1970--2013 \citep[taken from the replication deposit of][]{ciminelli2022}; the OECD employment-protection index for regular contracts (1985--2025; \citealt{oecdepl2026}); and unemployment-benefit replacement rates from the Comparative Welfare Entitlements Project (CWEP) \citep{cwep2022}.
+I use three reform measures.
+The IMF database of major reforms \citep{duval2018} records liberalisations and reversals of employment protection and unemployment benefits for 1970--2013 \citep[taken from the replication deposit of][]{ciminelli2022}.
+The OECD employment-protection index covers regular contracts in 1985--2025 \citep{oecdepl2026}.
+Unemployment-benefit replacement rates come from the Comparative Welfare Entitlements Project (CWEP) \citep{cwep2022}.
+Following the IMF database, I call a cut in these cross-country measures a \emph{liberalisation}.
 Unemployment, output gaps and public debt come from AMECO \citep{ameco2026}, government ideology from the Comparative Political Data Set \citep{cpds2022}.
 Because the models use three-year changes in unemployment, the estimation samples start in 1973 (IMF) and 1986 (OECD index).
 
@@ -132,7 +137,9 @@ Because the models use three-year changes in unemployment, the estimation sample
 Parliamentary attention is measured by counting topic words in all 4,652 Bundestag plenary records since 1949 \citep{fobbe2026}.
 In a stratified random sample of 1,170 hits, read by hand, 92 percent referred to the intended topic.
 
-\paragraph{Labour market and politics.} Unemployment rates and flows come from the Federal Employment Agency \citep{ba2025,ba2026a}, output gaps from AMECO and the OECD \citep{ameco2019,ameco2026,oecd2026}, union density and bargaining coverage from the OECD/AIAS database, the Comparative Political Data Set and the IAB establishment panel \citep{ictwss2025,cpds2022,iab2026}, and German political variables from the Bundestag's data handbook, ParlGov and the Federal Returning Officer \citep{datenhandbuch,parlgov2024,bwl2025}.
+\paragraph{Labour market and politics.} Unemployment rates and flows come from the Federal Employment Agency \citep{ba2025,ba2026a}, and output gaps from AMECO and the OECD \citep{ameco2019,ameco2026,oecd2026}.
+Union density and bargaining coverage from the OECD/AIAS database, the Comparative Political Data Set and the IAB establishment panel \citep{ictwss2025,cpds2022,iab2026}.
+German political variables come from the Bundestag's data handbook, ParlGov and the Federal Returning Officer \citep{datenhandbuch,parlgov2024,bwl2025}.
 
 \section{When Germany cut its core}\label{sec:germany}
 
@@ -188,7 +195,8 @@ Table~\ref{tab:logit} estimates the relation.
 A three-point rise in unemployment roughly quadruples the odds of a core cut, and major cuts respond more strongly than cuts of any size.
 The same rise does not predict expansions of the core, pension cuts or cuts at the margin.
 Rising unemployment does not go with more legislation in general, only with cuts to the core.
-If the thirteen cut years were assigned at random, a difference in the mean rise of unemployment as large as the observed one would occur in 0.3 percent of cases; if the random assignment keeps the time structure of the data, in 5 percent.
+If the thirteen cut years were assigned at random, a difference in the mean rise of unemployment as large as the observed one would occur in 0.3 percent of cases.
+If the random assignment keeps the time structure of the data, it would occur in 5 percent.
 Counting Hartz IV as a core cut in its year of implementation, 2005, gives a coefficient of 0.53 (s.e. 0.20).
 
 Monthly data show that unemployment rose before the vote (figure~\ref{fig:event}).
@@ -280,7 +288,9 @@ With fiscal and ideological controls, the effect on core measures survives only 
 One result differs: liberalisation at the margin, here of temporary contracts, also follows rising unemployment.
 
 Whether the link held after 2005 is unclear.
-For falls of the OECD index, the positive post-2005 interaction comes from Greece, Portugal, Ireland and Spain, which liberalised mostly during the euro crisis, under assistance programmes or, in Spain's case, under market pressure; without them it turns negative ($-0.6$, s.e. 0.6; $-1.1$, s.e. 0.5, for falls of more than 0.1 points).
+For falls of the OECD index, the positive post-2005 interaction comes from Greece, Portugal, Ireland and Spain.
+They liberalised mostly during the euro crisis, under assistance programmes or, in Spain's case, under market pressure.
+Without them the interaction turns negative ($-0.6$, s.e. 0.6; $-1.1$, s.e. 0.5, for falls of more than 0.1 points).
 For the IMF indicator the interaction stays at 1.2 but becomes imprecise (s.e. 2.4).
 Liberalisation also responded more strongly to unemployment inside the euro area (IMF core indicator: 2.0 points more per point, s.e. 0.9), as one would expect where devaluation is not available.
 
@@ -319,7 +329,8 @@ Large issues crowd it out: the migration debate of 2015 went with lower unemploy
 
 People did notice the slump, but not as a threat to their own jobs.
 In the Allensbach survey of September 2023, 7 percent of people in work worried about losing their job, against up to 38 percent in 2000--05 \citep{koecher2023}.
-The balance of people judging the national economy good rather than bad fell to $-26$ in 2024, while the same balance for their own situation stood at $+49$, against $+31$ and $+32$ in the slumps of 1993 and 2003 (appendix figure~\ref{fig:judgements}).
+The balance of people judging the national economy good rather than bad fell to $-26$ in 2024.
+The same balance for their own situation stood at $+49$, against $+31$ and $+32$ in the slumps of 1993 and 2003 (appendix figure~\ref{fig:judgements}).
 The pressure did not attach to the labour market.
 
 \paragraph{Insiders.} The Politbarometer has asked employed respondents every year since 1989 whether their own job is at risk.
@@ -351,7 +362,8 @@ The annual model expects 1.5 core-cut years in 2005--12 and 3.2 in 2013--26.
 Neither shortfall alone is unusual: under the model, the probability of no cut in 2005--12 is 0.17, and that of at most one in 2013--26 is 0.13.
 Only taken together is the shortfall unusual (0.03).
 A direct test points the same way.
-Adding an indicator for the years since 2005 to the models fitted on all years lowers the odds of a core cut to about a fifth: odds ratio 0.22 in the monthly model (penalised likelihood-ratio test, $p=0.02$) and 0.23 in the annual model ($p=0.07$; 0.21 and $p=0.11$ with fiscal controls).
+Adding an indicator for the years since 2005 to the models fitted on all years lowers the odds of a core cut to about a fifth.
+The odds ratio is 0.22 in the monthly model (penalised likelihood-ratio test, $p=0.02$) and 0.23 in the annual model ($p=0.07$; 0.21 and $p=0.11$ with fiscal controls).
 The OECD panel does not show this shortfall, because its measures are coarser than the German record.
 Models with country fixed effects expect 0.6 to 0.9 liberalisations in the IMF data for 2005--13, against one (Hartz IV, which this paper codes as a change at the margin).
 They expect 0.1 to 0.2 falls of the OECD index in 2005--19, against none.
@@ -360,21 +372,26 @@ In 2005--12 German labour-market and pension legislation changed direction.
 Of the laws on the core, the margin and pensions, 56 percent cut or deregulated in 1990--2004 and 22 percent in 2005--12; the share that expanded or re-regulated rose from 30 to 67 percent.
 The first stated motive shifted from budget consolidation (16 to 4 percent of laws) towards fairness and protection (12 to 37 percent).
 The laws of these years lengthened unemployment benefit for older workers (2008), guaranteed that pensions would not fall (2009), departed from the pension formula in pensioners' favour (2006, 2008) and extended sectoral minimum wages (2007, 2009).
-In law-level models that control for the rise in unemployment, the fall in budget motives is not significant, the rise of fairness motives is imprecise (coefficient 0.95, s.e. 0.61), and the lower share of cuts is significant only in 2013--26 ($-1.28$, s.e. 0.50; appendix~\ref{app:gap}).
+Law-level models control for the rise in unemployment.
+In them the fall in budget motives is not significant, and the rise of fairness motives is imprecise (coefficient 0.95, s.e. 0.61).
+The lower share of cuts is significant only in 2013--26 ($-1.28$, s.e. 0.50; appendix~\ref{app:gap}).
 The pattern fits a political correction after Hartz, during which the SPD lost 15.5 points of its 2002 vote by 2009, but the grand coalition of 2005--09 and the electoral losses cannot be separated.
 
 \subsection{The radical right and the price of liberalisation}\label{sec:rr}
 
 Elections offer a sharp test of whether the political price of cutting protection rose, because vote shares jump on election day.
 For 291 general elections in the 21 countries, I compare the three years after each election with the three years before it.
-Liberalisations decline more after elections in which the radical right gains more: by 1.0 percentage points per point of gain for the IMF indicator (s.e. 0.2) and by 0.8 (s.e. 0.3) for falls of the OECD index, against mean probabilities of 6 and 4 percent, with window and year fixed effects and the rise in unemployment as a control (figure~\ref{fig:election}).
+Liberalisations decline more after elections in which the radical right gains more (figure~\ref{fig:election}).
+Per point of gain they fall by 1.0 percentage points for the IMF indicator (s.e. 0.2) and by 0.8 (s.e. 0.3) for falls of the OECD index, against mean probabilities of 6 and 4 percent.
+The models include window and year fixed effects and the rise in unemployment as a control.
 The later gain predicts nothing in the years before the election, and gains of the radical left have no effect.
 After the 39 elections with a radical-right gain of three points or more, the share of years with an IMF liberalisation fell from 9.4 to 3.2 percent; after the others it stayed at about 6 percent.
 The estimate holds with yearly controls for the output gap, net migration and the left cabinet share.
 It also holds without the migration years 2015--17, without the elections after which a radical-right party joined or supported a government, and when any single country is left out.
 Randomisation inference gives $p=0.003$ and $p=0.01$, and a wild-cluster bootstrap $p=0.003$ (appendix table~\ref{tab:election}).
 
-Part of the IMF estimate may be a return to normal. Large radical-right gains followed years of frequent liberalisation (the 9.4 percent above, against 5.6 percent before the other elections), and the radical-right vote tends to be higher in the years after liberalisations, though it also moves before them (appendix~\ref{app:gap}).
+Part of the IMF estimate may be a return to normal. Large radical-right gains followed years of frequent liberalisation (the 9.4 percent above, against 5.6 percent before the other elections).
+The radical-right vote also tends to be higher in the years after liberalisations, though it also moves before them (appendix~\ref{app:gap}).
 The design then compares a high pre-election rate with a normal post-election rate.
 Letting the post-election change depend on the pre-election rate halves the IMF coefficient to $-0.48$ (s.e. 0.21); in the 221 of 267 windows without a liberalisation before the election it is $-0.33$ (s.e. 0.28).
 Both checks condition on the outcome and so bound rather than remove the reversion.
@@ -389,7 +406,8 @@ The firmer evidence therefore concerns the OECD index, which measures the protec
 \end{figure}
 
 The effect is clearest for employment protection.
-For the regular-contract component of the IMF indicator it is $-0.5$ (s.e. 0.2), for its unemployment-benefit component $-0.5$ (s.e. 0.3), similar in relative size but imprecise; for falls of the CWEP benefit replacement rate it is small and insignificant, and for pension and sick-pay cuts there is none.
+For the regular-contract component of the IMF indicator it is $-0.5$ (s.e. 0.2), for its unemployment-benefit component $-0.5$ (s.e. 0.3), similar in relative size but imprecise.
+For falls of the CWEP benefit replacement rate the effect is small and insignificant, and for pension and sick-pay cuts there is none.
 This fits arguments that radical-right parties court insiders' votes on social policy \citep{rathgeb2022} and evidence that their participation in government goes with less deregulation \citep{roeth2018}.
 In the level regressions, which use the whole panel, each point of radical-right vote share goes with an annual probability of liberalisation about 0.5 percentage points lower.
 
@@ -413,9 +431,11 @@ Hartz IV changed which benefit the unemployed receive.
 Since 2005, 57 to 70 percent of the registered unemployed have received minimum income support and only 30 to 43 percent in unemployment insurance \citep{ba2026a}.
 This paper codes minimum income support as the margin, so its cuts do not count as core cuts.
 Yet in fiscal and political terms it became the main benefit for the unemployed, and before 2005 its predecessor for the long-term unemployed, earnings-related unemployment assistance, was cut in 1996 and 1999 within the same area.
-Counting cuts to minimum income support with those to unemployment benefit, sick pay and short-time work, the annual model fitted on 1968--2004 expects 4.8 years with a benefit cut in 2005--26, and there were five: 2006, 2010, 2016, 2024 and 2026.
+Suppose cuts to minimum income support count with those to unemployment benefit, sick pay and short-time work.
+Then the annual model fitted on 1968--2004 expects 4.8 years with a benefit cut in 2005--26, and there were five: 2006, 2010, 2016, 2024 and 2026.
 The odds ratio of the years since 2005 is 1.11 ($z=0.15$).
-Counting only moderate and major cuts, a model fitted to these cuts alone expects 4.8 years, and three occurred (2006, 2010 and the new minimum-income law of 2026); without the narrow exclusion of EU citizens in 2016 or without 2026, four.
+Counting only moderate and major cuts, a model fitted to these cuts alone expects 4.8 years, and three occurred (2006, 2010 and the new minimum-income law of 2026).
+Dropping the narrow exclusion of EU citizens in 2016, or the law of 2026, leaves four of the five years.
 Benefit cuts therefore did not stop after 2005; they changed target.
 They also changed timing.
 Cuts to minimum income support did not follow rising unemployment before 2005 (coefficient 0.16, s.e. 0.25), and after 2005 they came when unemployment had fallen or risen little over three years, by $-1.5$ to $+0.6$ points.
@@ -463,12 +483,15 @@ The survey measures cover West Germany only until 1990.
 
 The argument can be tested in the coming years.
 A cut to a core institution that affects more than one in ten employees or all unemployment-benefit claimants, passed without a rise in unemployment of at least one point over three years, would count against it.
-Applied to the past, this rule flags two cases: the abolition of benefit uprating in Hartz I (2002), passed after unemployment had fallen by 0.9 points, and the benefit-duration cut of 2003, which came after a rise of 0.9 points, though from a level of 11 percent.
+Applied to the past, this rule flags two cases.
+Hartz I abolished benefit uprating in 2002, after unemployment had fallen by 0.9 points.
+The benefit-duration cut of 2003 came after a rise of 0.9 points, though from a level of 11 percent.
 The labour-law package adopted by the cabinet in November 2026 would let employers dismiss, against severance, employees earning more than 1.75 times the pension contribution ceiling, about 177,000 euros a year \citep{bmas2026}.
 Like the 2019 rule it is narrow and would be at most a weak counter-example.
 A rise in unemployment of two points or more without any core cut within three years would suggest that the trigger no longer works even when its condition returns.
 The models give a sense of what to expect.
-For 2026--28 the pre-2005 rule implies a probability of 0.6 to 0.8 of at least one year with a core cut, depending on whether unemployment stays at its 2025 level or rises by three points; with the post-2005 shift it is 0.2 to 0.4.
+For 2026--28 the pre-2005 rule implies a probability of 0.6 to 0.8 of at least one year with a core cut, depending on whether unemployment stays at its 2025 level or rises by three points.
+With the post-2005 shift it is 0.2 to 0.4.
 Had unemployment risen by three points in 2022--25, the pre-2005 rule would have expected 1.3 core-cut years in 2023--25 instead of 0.8.
 
 \section{Conclusion}\label{sec:concl}
