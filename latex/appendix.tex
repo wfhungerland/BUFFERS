@@ -1,13 +1,12 @@
 \section{Data and coding}\label{app:coding}
 
-\paragraph{Search protocol.} For every year from 1965 to 2026, I searched for laws in the Bundestag's records of legislative proceedings (1976--2021) and from the plenary protocols (1965--76, 2018--26), with the IAB chronicle of labour-market policy as a content source.
+\paragraph{Search protocol.} For every year from 1965 to 2026, I searched for laws in the Bundestag's records of legislative proceedings (1976--2021) and in the plenary protocols (1965--76, 2018--26), with the IAB chronicle of labour-market policy as a content source.
 The search did not use unemployment, output or recession data and gave each year the same effort.
 Two checks tested recall.
 The first used an earlier coding built around downturns.
 Of its 65 laws, the year-by-year search found 59.
 It missed two, which were then added (a 1974 tax-reform law and a 2016 minimum-income law); the other four are ordinances outside the frame.
 With these two, the search found 166 laws.
-The second check added two more, giving 168 laws, 167 of them with a known date of passage.
 One law of 1986 (on fixed-term contracts for doctors in training) has no recorded date of Bundestag passage and is excluded from the series.
 Ordinances, mainly on short-time work, are listed but not coded.
 The second check used the IAB chronicle of changes to the Labour Promotion Act 1969--93.
@@ -16,6 +15,7 @@ It lists 23 laws within the scope of this paper, leaving aside two laws that onl
 The search had found 20 of them, and one more had been added after the first check.
 Two were missing: the Resettlers' Integration Act of 1989, which replaced unemployment benefit for ethnic German resettlers and GDR migrants with a lower flat-rate allowance, and a minor training-allowance expansion of 1991.
 Both are now coded.
+The second check thus added two more, giving 168 laws, 167 of them with a known date of passage.
 The 1989 law is coded as a change at the margin because it concerned newcomers without German insurance records.
 Coding it as a core cut adds a cut year with falling unemployment and lowers the coefficient in table~\ref{tab:logit} to 0.41 (0.18).
 
@@ -28,7 +28,7 @@ Hartz IV (2005) is coded as a change at the margin because it replaced unemploym
 \paragraph{Second coder.} Both codings were prepared with an AI assistant (Claude, Anthropic) working under a written protocol, in separate runs; the author reviewed the results.
 The second coder recoded direction, size and target from the item descriptions and sources, without the first coder's codes and without cycle data.
 For the 165 dated laws coded before the IAB check, agreement on direction is 76 percent (Cohen's kappa 0.67), on cut versus other 97 percent, on target 99 percent, on size within one step 100 percent; both coders identify the same thirteen core-cut years.
-The second coder worked from the first coder's descriptions, so the two codings are not fully independent.
+The second coder worked from the first coder's descriptions, so the two codings are not independent.
 They check consistency; the completeness of the search rests on the two recall checks.
 
 
@@ -133,7 +133,7 @@ A regression of unemployment salience on the unemployment rate, its change and t
 The series is West German until 1990.
 
 \paragraph{Parliament.} Hits of nineteen topic dictionaries were counted in all plenary records; hits on dismissal protection near tenancy vocabulary and hyphenated benefit names were excluded.
-Precision, from 1,170 hand-coded hits, ranges from 0.75 to 1.00 by topic and period.
+Precision, from 1,170 hand-coded hits, ranges from 75 to 100 percent by topic and period.
 Figure~\ref{fig:topics} shows three groups of topics over time.
 
 \begin{figure}[h]
@@ -144,8 +144,7 @@ Figure~\ref{fig:topics} shows three groups of topics over time.
 \end{figure}
 
 \paragraph{Economic judgements.} Figure~\ref{fig:judgements} shows the balance of good over bad judgements of the national economy and of respondents' own situation.
-In the slump of 2022--24 respondents judged their own situation better than in the slumps of 1993 and 2003.
-Voters weigh the national economy when they vote \citep{kinder1981}.
+In the slump of 2022--25 respondents judged their own situation better than in the slumps of 1993 and 2003.
 
 \begin{figure}[h]
 \centering
@@ -196,7 +195,7 @@ Coordinated-market equilibrium & Post-2005 weakening no stronger in coordinated 
 Trade compensation & OECD panel: $-3.4$ pp (IMF) and $-1.8$ pp (OECD index) per point of 3-year rise in the China import share; instrument weak; German net imports from China fell after 2008 & Open: association, not identified \\
 \bottomrule
 \end{tabular}
-\tablenote{pp: percentage points of the annual probability. Fund reserves and saturation are conjectures; all other candidates are tested with these data. Sources: own coding; Federal Employment Agency; \citet{comtrade2026}; \citet{bwl2025}; \citet{cwep2022}; \citet{duval2018}; OECD; \citet{cpds2022}; \citet{oecdvac2026}. Details in the paragraphs below.}
+\tablenote{pp: percentage points of the annual probability. Fund reserves and saturation are conjectures; all other candidates are tested with these data; change of target is not among the ten primary tests in table~\ref{tab:tests}. Sources: own coding; Federal Employment Agency; \citet{comtrade2026}; \citet{bwl2025}; \citet{cwep2022}; \citet{duval2018}; OECD; \citet{cpds2022}; \citet{oecdvac2026}. Details in the paragraphs below.}
 \end{table}
 
 \paragraph{Fund reserves and benefit duration.} Two conjectures fit the German case but cannot be tested.
@@ -209,7 +208,7 @@ Benefit duration, in turn, had little left to cut: in 2019 a 40-year-old receive
 In the OECD panel, rising unemployment is followed by falls of the protection index mainly where coverage is high, but this does not explain the German shortfall: most of the fall in coverage came before 2005, the interaction is not robust for the IMF indicator, and lower coverage also goes with more liberalisation overall.
 Employers did not lose interest in legislation.
 In 1996 all employers' associations heard by the committee called the bill, which loosened dismissal protection in small firms, at least a step in the right direction \citep{bt5107}; in 2003 the Confederation of German Employers' Associations (BDA) called the new rules a step in the right direction that did not go far enough \citep{bt1587}; and in 2008 it rejected the restored benefit duration for older workers as putting the reform into reverse \citep{bt7866}.
-Business kept asking; after 2005 governments said no.
+Business kept asking; in 2008 the government said no.
 The unions took the opposite side each time.
 In 1996 the German Trade Union Confederation (DGB) expected arbitrary dismissals in small firms and a negative effect on employment on balance, and the metalworkers' union IG Metall rejected opening clauses as a source of extortion \citep{bt5107}.
 In 2003 the DGB rejected the bill as cutting employees' and insured persons' rights deeply without any positive effect on the labour market \citep{bt1587}.
@@ -217,7 +216,7 @@ In 2008 it welcomed the longer benefit for older workers and asked for benefits 
 
 \paragraph{Trade compensation.} Open economies tend to compensate workers exposed to world markets \citep{rodrik1998}; by extension, governments might refrain from cutting protection while import competition rises.
 Imports from China rose from 3.4 percent of German imports in 2000 to 9.8 percent in 2010 \citep{comtrade2026}.
-In the OECD panel, a rise of one point in the China import share over three years goes with a 3.4 percentage point lower annual probability of a core liberalisation (s.e. 1.5, IMF indicator) and a 1.8 point lower probability of a fall of the protection index (s.e. 1.0), next to the rise in unemployment; per standard deviation within countries and years, $-2.7$ and $-1.5$ points, against means of 8.5 and 4.6 percent.
+In the OECD panel, a rise of one point in the China import share over three years goes with a 3.4 percentage point lower annual probability of a core liberalisation (s.e. 1.5, IMF indicator) and a 1.8 point lower probability of a fall of the protection index (s.e. 1.0), next to the rise in unemployment; per standard deviation within countries and years, $-2.7$ and $-1.5$ points, against means of 8.5 and 4.6 percent in these samples from 1991.
 The association is not identified.
 The level of the share has the opposite sign for the IMF indicator.
 Measured as imports from China in percent of GDP, gross or net of exports to China, the association holds for the OECD index ($-7.1$, s.e. 2.9, and $-5.1$, s.e. 2.0, per point of GDP) but not for the IMF indicator.
@@ -334,7 +333,7 @@ Panel, country and year fixed effects, next to the three-year rise in unemployme
 Election design from 1991 with the three-year rise as control: radical-right gain $-1.01$ (0.34) and $-0.74$ (0.28), against $-1.02$ (0.34) and $-0.73$ (0.28) without it; with the rise in the share over the window interacted with the post period, $-0.94$ (0.28) and $-0.70$ (0.33).
 Radical-right gain at 165 national elections on the three-year rise in the share: $-0.19$ (0.54) points per point.
 
-\paragraph{Feedback.} Do liberalisations feed the fringe?
+\paragraph{Feedback.} Liberalisations do not clearly feed the fringe.
 The outcome is the change in the fringe vote share from the year before a liberalisation, with country and year fixed effects: radical right $+0.87$ (0.46) four years before, $-0.51$ (0.23) in the year, $+2.44$ (1.02) six years after (IMF indicator); radical left $+0.26$ (0.84) six years after.
 The movement before liberalisations rules out a clean reading of the later gain as a backlash.
 
