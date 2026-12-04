@@ -79,25 +79,26 @@ def k1():
 
 # K2: expected versus observed after 2005
 def k2():
-    fig, ax = plt.subplots(figsize=(W, 2.8))
-    rows = [("Core cuts", [("Expected if unemployment had\nmoved as before 2005", 7.3, GREY),
-                           ("Expected given actual\nunemployment", 4.7, BLUE), ("Observed", 1, ORANGE)]),
-            ("Benefit cuts incl.\nminimum income support", [("Expected", 4.8, BLUE), ("Observed", 5, AQUA)])]
+    fig, ax = plt.subplots(figsize=(W, 3.3))
+    rows = [("Cuts for people\nin work", [("Expected if unemployment had\nmoved as before 2005", 7.3, GREY),
+                           ("Expected, given how\nunemployment actually moved", 4.7, BLUE), ("Observed", 1, ORANGE)]),
+            ("Benefit cuts incl.\nbasic income support", [("Expected", 4.8, BLUE), ("Observed", 5, AQUA)])]
     y = 0; ticks = []; labels = []
     for grp, bars in rows:
+        ax.text(-0.15, y, grp.replace("\n", " "), va="center", ha="right", fontsize=8.5, color=INK, fontweight="bold")
+        y -= 0.85
         for lab, v, c in bars:
             ax.barh(y, v, height=0.72, color=c, edgecolor="white", lw=2)
             ax.text(v + 0.12, y, f"{v:g}", va="center", fontsize=8.5, color=INK)
             ax.text(-0.15, y, lab, va="center", ha="right", fontsize=7.5, color=INK2)
             y -= 1
-        ax.text(-5.3, y + len(bars) / 2 + 0.5, grp, va="center", ha="left", fontsize=8.5, color=INK, fontweight="bold")
         y -= 0.6
     ax.set_yticks([]); ax.set_xlim(0, 8.2); ax.spines["left"].set_visible(False)
     ax.grid(axis="x", color=GRID, lw=0.7); ax.set_axisbelow(True)
     ax.set_xlabel("Years with a cut, 2005–26")
-    ax.annotate("Low unemployment explains\n2.6 of the 6.3 missing years", (1.6, -2), fontsize=7.5, color=INK2, va="center")
-    title(fig, "Core cuts went missing after 2005; benefit cuts did not, they moved",
-          "Years with a cut in 2005–26: model fitted on 1968–2004 against the record")
+    ax.annotate("Low unemployment explains\n2.6 of the 6.3 missing years", (1.6, -2.85), fontsize=7.5, color=INK2, va="center")
+    title(fig, "After 2005, cuts for people in work went missing; benefit cuts moved",
+          "Years with a cut in 2005–26: what the pre-2005 pattern predicts, and what happened")
     fig.text(0, -0.10, "Annual penalised-likelihood logits on the three-year change in unemployment. Source: own coding and calculation.",
              fontsize=7, color=INK2)
     fig.subplots_adjust(left=0.37)
@@ -120,8 +121,8 @@ def k3():
     a1.bar(x, p.values, width=0.55, color=ORANGE, edgecolor="white", lw=2)
     for i, (v, k) in enumerate(zip(p.values, n.values)):
         a1.text(i, v + 2, f"{v:.0f} %", ha="center", fontsize=8.5); a1.text(i, -9, f"n = {k}", ha="center", fontsize=7, color=INK2)
-    a1.set_ylim(0, 75); a1.set_ylabel("Years with a core cut, %"); style(a1)
-    a1.set_title("1968–2004: the more unemployment had risen, the likelier a core cut", loc="left", color=INK, fontsize=9)
+    a1.set_ylim(0, 75); a1.set_ylabel("Years with a cut, %"); style(a1)
+    a1.set_title("Until 2004: the more unemployment had risen, the likelier a cut for people in work", loc="left", color=INK, fontsize=9)
     w = 0.36
     a2.bar(x - w / 2 - 0.01, sh_pre.values, width=w, color=BLUE, edgecolor="white", lw=2, label="1968–2004")
     a2.bar(x + w / 2 + 0.01, sh_post.values, width=w, color=AQUA, edgecolor="white", lw=2, label="2005–2025")
@@ -132,8 +133,8 @@ def k3():
     a2.set_title("After 2005 the trigger rarely fired: unemployment mostly fell", loc="left", color=INK, fontsize=9)
     a2.set_xticks(x); a2.set_xticklabels([f"Unemployment {s}" for s in names[:1]] + [f"{s} pts" for s in names[1:]])
     a2.set_xlabel("Change in the unemployment rate over the previous three years")
-    title(fig, "Rising unemployment was the occasion for core cuts, and the occasion disappeared",
-          "Germany, registered unemployment rate; core cuts by year of Bundestag passage")
+    title(fig, "Rising unemployment triggered cuts for people in work, and the trigger disappeared",
+          "Germany; cuts to dismissal protection, unemployment benefit, sick pay or short-time work")
     save(fig, "k3_trigger")
 
 
@@ -155,11 +156,11 @@ def k4():
     yrs = np.arange(1965, 2027)
     cy = pd.Series(yrs).isin(core.index).values.astype(int)
     gy = pd.Series(yrs).isin(gmin_post.index).values.astype(int)
-    axs[2].bar(yrs, cy, width=0.8, color=ORANGE, edgecolor="white", lw=0.5, label="Core protection")
-    axs[2].bar(yrs, gy, width=0.8, bottom=cy, color=AQUA, edgecolor="white", lw=0.5, label="Minimum income support (from 2005)")
+    axs[2].bar(yrs, cy, width=0.8, color=ORANGE, edgecolor="white", lw=0.5, label="For people in work")
+    axs[2].bar(yrs, gy, width=0.8, bottom=cy, color=AQUA, edgecolor="white", lw=0.5, label="Basic income support (from 2005)")
     axs[2].set_ylim(0, 1.6); axs[2].set_yticks([]); axs[2].legend(loc="upper left", ncol=2)
     axs[2].set_title("3  Years with cuts", loc="left", fontsize=9, color=INK)
-    title(fig, "The defeated enemy: unemployment fell, voters stopped worrying, core cuts stopped",
+    title(fig, "Unemployment fell, voters stopped worrying, cuts for people in work stopped",
           "Germany, 1965–2026; shaded: since 2005")
     fig.text(0, 0.03, "Sources: Federal Employment Agency; Forschungsgruppe Wahlen, Politbarometer (from 1986, West Germany until 1990); own coding.",
              fontsize=7, color=INK2)
