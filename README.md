@@ -1,8 +1,8 @@
 # The defeated enemy
 
-Working paper: *The defeated enemy: Unemployment and cuts to labour protection in Germany, 1968–2026* (Wolf-Fabian Hungerland, 2026). Written in a personal capacity.
+Paper: *The defeated enemy: Unemployment and cuts to labour protection in Germany, 1968–2026* (Wolf-Fabian Hungerland, 2026). Written in a personal capacity.
 
-- Paper (PDF): `manuscript/submission/Hungerland (2026) The defeated enemy (working paper).pdf`
+- Paper (PDF): `manuscript/submission/ejpe/manuscript.pdf`
 - LaTeX source: `latex/`
 - Replication: see [REPLICATION.md](REPLICATION.md); run `bash run_all.sh`.
 - Legislative coding: `coding/reform_coding_v3.yaml` (168 laws, 1965–2026) with protocol.

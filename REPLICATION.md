@@ -1,6 +1,6 @@
 # Replication package
 
-Hungerland, W.-F. (2026). *The defeated enemy: Unemployment and cuts to labour protection in Germany, 1968–2026.* Working paper.
+Hungerland, W.-F. (2026). *The defeated enemy: Unemployment and cuts to labour protection in Germany, 1968–2026.* Manuscript submitted to the European Journal of Political Economy.
 
 Archived on Zenodo: [https://doi.org/10.5281/zenodo.24695079](https://doi.org/10.5281/zenodo.24695079) (all versions).
 
@@ -14,7 +14,7 @@ This repository contains the legislative coding, all derived series used in the 
 | `results/` | Output of every script (Markdown tables and CSV aggregates). Survey results are aggregates only. |
 | `scripts/` | Python scripts, listed in section 3. |
 | `figures/` | Figures as PDF and PNG. |
-| `latex/` | Paper source (`wp.tex` working paper, `ejpe.tex` journal version; text in `body.tex`, `appendix.tex`, `abstract.tex`). |
+| `latex/` | Paper source (`ejpe.tex`; text in `body.tex`, `appendix.tex`, `abstract.tex`). |
 
 ## 2. Raw data
 

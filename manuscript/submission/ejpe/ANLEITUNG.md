@@ -2,15 +2,7 @@
 
 Vorher: dienstliche Freigabe einholen. Ohne Freigabe nichts hochladen.
 
-## 1. SSRN (Working Paper)
-
-1. [ssrn.com](https://www.ssrn.com) öffnen, anmelden oder kostenlos registrieren.
-2. „Submit a Paper“ wählen.
-3. Datei hochladen: `manuscript/submission/Hungerland (2026) The defeated enemy (working paper).pdf`.
-4. Titel, Abstract, Schlagwörter und JEL-Codes von Seite 1 übernehmen.
-5. Alternativ: beim EJPE-Upload das Häkchen „post on SSRN“ setzen; dann entfällt Schritt 1.
-
-## 2. European Journal of Political Economy
+## European Journal of Political Economy
 
 Das Journal begutachtet einseitig anonym: Der Name darf im Manuskript stehen.
 
