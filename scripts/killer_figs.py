@@ -168,3 +168,43 @@ def k4():
 
 for f in (k1, k2, k3, k4):
     f()
+
+
+# K1b: one panel, cuts sit on the unemployment line, plain labels
+def k1b():
+    from matplotlib.lines import Line2D
+    from matplotlib.transforms import blended_transform_factory as btf
+    fig, ax = plt.subplots(figsize=(W, 3.6))
+    uu = u.loc[1965:2025]
+    ax.axvspan(2004.5, 2026.8, color="#f1f1f1", lw=0, zorder=0)
+    ax.plot(uu.index, uu.values, color=BLUE, lw=2.2, zorder=2)
+    yv = lambda y: u.get(y, u.loc[2025])  # noqa: E731
+    for y in core.index:
+        ax.plot(y, yv(y), "o", ms=8, color=ORANGE, mec="white", mew=1.5, zorder=4)
+    for y in gmin_post.index:
+        ax.plot(min(y, 2025.6), yv(y), "s", ms=8, color=AQUA, mec="white", mew=1.5, zorder=4)
+    ax.set_xlim(1964, 2027); ax.set_ylim(0, 14); style(ax)
+    ax.set_ylabel("Unemployment rate, %")
+    ax.text(1966, 9.8, "Unemployment rate", color=BLUE, fontsize=8.5, fontweight="bold")
+    tr = btf(ax.transData, ax.transAxes)
+    ax.text(1966, 1.17, "Until 2003: unemployment climbs", transform=tr, fontsize=8.5, color=INK, fontweight="bold")
+    ax.text(1966, 1.13, "12 years with cuts for people in work,\nmostly right after a rise", transform=tr,
+            fontsize=8, color=INK2, va="top")
+    ax.text(2005, 1.17, "Since 2005: unemployment falls", transform=tr, fontsize=8.5, color=INK, fontweight="bold")
+    ax.text(2005, 1.13, "1 small cut for people in work;\n5 years with cuts to basic income support",
+            transform=tr, fontsize=8, color=INK2, va="top")
+    h = [Line2D([], [], marker="o", ls="", ms=8, color=ORANGE, mec="white", mew=1.5),
+         Line2D([], [], marker="s", ls="", ms=8, color=AQUA, mec="white", mew=1.5)]
+    ax.legend(h, ["Cut for people in work (dismissal protection,\nunemployment benefit, sick pay, short-time work)",
+                  "Cut to basic income support\nfor the long-term unemployed"],
+              loc="upper left", bbox_to_anchor=(0, -0.1), ncol=2, fontsize=7.5, handletextpad=0.4, columnspacing=1.5)
+    fig.text(0.0, 1.16, "When unemployment rose, Germany cut workers' protections.", fontsize=11, fontweight="bold",
+             color=INK, ha="left", va="bottom")
+    fig.text(0.0, 1.10, "Once unemployment was defeated, those cuts stopped.", fontsize=11, fontweight="bold",
+             color=INK, ha="left", va="bottom")
+    fig.text(0, -0.17, "Registered unemployment rate (West Germany until 1990). Markers: years in which the Bundestag passed a cut. "
+             "Sources: Federal Employment Agency; own coding.", fontsize=7, color=INK2)
+    save(fig, "k1_timeline_two_rows")
+
+
+k1b()
