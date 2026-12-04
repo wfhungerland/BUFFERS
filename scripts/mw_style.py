@@ -1,8 +1,8 @@
 """Figure style of the Makrowolf monitor (macrowolf.eu), for matplotlib.
 
-Source Sans 3, thin lines, no frame, light horizontal grid with a dark zero line,
+Black and white (for print). Source Sans 3, thin lines, no frame, light horizontal grid with a dark zero line,
 unit on the top tick label, few year labels, values written at the end of each line
-(value bold in the line colour, name small beneath), legend as coloured words above the plot.
+(value bold, name small beneath), legend as coloured words above the plot.
 Fonts: scripts/fonts (SIL Open Font License, see OFL.txt there).
 """
 from pathlib import Path
@@ -14,11 +14,12 @@ FONT_DIR = Path(__file__).resolve().parent / "fonts"
 for f in FONT_DIR.glob("*.ttf"):
     font_manager.fontManager.addfont(str(f))
 
-# colours as PAL in the Makrowolf monitor (checked for colour-vision deficiency, fixed order)
-BLUE, TEAL, PURPLE, PINK, CYAN, NAVY, GREEN = ["#2a78d6", "#16a085", "#7a4fd6", "#d64f8f", "#1f9ac9", "#3b4a9e", "#5f8f1f"]
-INK = "#111111"      # titles, zero line
+# black and white for print: black for the main series, greys for the rest, open vs. filled markers
+INK = "#111111"      # main series, zero line, values
+DARK = "#555555"     # second series
+GREY = "#8c8c8c"     # third series, reference lines
 TEXT = "#333333"     # labels
-MUTE = "#9a9a9a"     # axis numbers, notes
+MUTE = "#8c8c8c"     # axis numbers, notes
 GRID = "#e6e6e6"     # grid lines
 BAND = "#efefef"     # shaded periods
 W = 6.3              # text width of the manuscript, inches
@@ -33,6 +34,7 @@ mpl.rcParams.update({
     "axes.spines.top": False,
     "axes.spines.right": False,
     "axes.spines.left": False,
+    "axes.spines.bottom": False,  # the zero line takes its place
     "axes.grid": True,
     "axes.grid.axis": "y",
     "axes.axisbelow": True,
@@ -74,6 +76,30 @@ def end_label(ax, x, y, value, name, color, dx=0.8, dy=0.0, fs=8.5):
                 color=color, ha="left", va="top", annotation_clip=False)
 
 
+def end_labels(ax, items, gap, dx=1.5, fs=8.5):
+    """Several end labels, spread vertically so that they keep at least `gap` (data units) apart.
+
+    items = [(x, y, value, name, colour), ...]
+    """
+    order = sorted(items, key=lambda it: it[1], reverse=True)
+    ys = []
+    for it in order:
+        y = it[1] if not ys else min(it[1], ys[-1] - gap)
+        ys.append(y)
+    for it, y in zip(order, ys):
+        x, y0, value, name, c = it
+        ax.annotate(value, (x, y), xytext=(dx * 4, 2), textcoords="offset points", fontsize=fs, fontweight="bold",
+                    color=c, ha="left", va="bottom", annotation_clip=False)
+        ax.annotate(name, (x, y), xytext=(dx * 4, 1), textcoords="offset points", fontsize=fs - 1, color=c,
+                    ha="left", va="top", annotation_clip=False)
+
+
+def halo(lw=2.5):
+    """White outline for labels that sit on top of data."""
+    from matplotlib import patheffects as pe
+    return [pe.withStroke(linewidth=lw, foreground="white")]
+
+
 def colour_legend(ax, items, y=1.04, x=0.0, fs=8.5):
     """Legend as coloured words in one line above the plot.
 
@@ -83,13 +109,19 @@ def colour_legend(ax, items, y=1.04, x=0.0, fs=8.5):
     from matplotlib.offsetbox import AnchoredOffsetbox, DrawingArea, HPacker, TextArea
     boxes = []
     for i, (kind, lab, col) in enumerate(items):
-        if kind == "dot":
+        if kind in ("dot", "open"):
             da = DrawingArea(9, 8, 0, 0)
-            da.add_artist(Line2D([4.5], [3.2], marker="o", ms=5.5, color=col, mec="white", mew=0.8, ls=""))
+            da.add_artist(Line2D([4.5], [3.2], marker="o", ms=5.5, ls="",
+                                 color="white" if kind == "open" else col, mec=col, mew=1.1))
             boxes.append(da)
-        elif kind == "line":
-            da = DrawingArea(14, 8, 0, 0)
-            da.add_artist(Line2D([0, 13], [3.2, 3.2], color=col, lw=1.6))
+        elif kind in ("line", "dash"):
+            da = DrawingArea(16, 8, 0, 0)
+            da.add_artist(Line2D([0, 15], [3.2, 3.2], color=col, lw=1.5, ls="--" if kind == "dash" else "-"))
+            boxes.append(da)
+        elif kind == "bar":
+            from matplotlib.patches import Rectangle
+            da = DrawingArea(9, 8, 0, 0)
+            da.add_artist(Rectangle((0.5, -0.3), 7, 7, color=col, lw=0))
             boxes.append(da)
         boxes.append(TextArea(lab + ("      " if i < len(items) - 1 else ""), textprops=dict(color=col, fontsize=fs)))
     box = HPacker(children=boxes, align="center", pad=0, sep=2)

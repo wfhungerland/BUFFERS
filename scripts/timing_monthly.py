@@ -130,23 +130,27 @@ def main():
           "| Core-cut months | " + " | ".join(f"{mean[J.index(j)]:+.2f}" for j in (-24, -12, -6, -1, 0, 6, 12)) + " |",
           "| All months | " + " | ".join(f"{A[J.index(j)]:+.2f}" for j in (-24, -12, -6, -1, 0, 6, 12)) + " |",
           f"\nEvents in event study: {len(P)}"]
-    # figure
-    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8})
-    fig, ax = plt.subplots(figsize=(6.3, 2.8))
+    # figure (Makrowolf style, black and white; see scripts/mw_style.py)
+    import mw_style as st
+    fig, ax = plt.subplots(figsize=(st.W, 2.9))
     for p in P:
-        ax.plot(J, p, color=GREY, lw=0.6)
-    ax.plot(J, mean, color=ORANGE, lw=2.2, label=f"Mean of {len(P)} core-cut months")
-    ax.plot(J, A, color=BLUE, lw=1.6, ls="--", label="Mean of all months, 1968-2025")
-    ax.axvline(0, color=INK2, lw=0.8)
-    ax.axhline(0, color=INK2, lw=0.5)
-    ax.text(0.5, ax.get_ylim()[1] * 0.92, "passage", fontsize=7, color=INK2)
-    ax.set_xlabel("Months relative to the Bundestag's final vote on a core cut")
-    ax.set_ylabel("Change in unemployment rate\nsince month -37 (pp)")
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(frameon=False, loc="upper left")
-    fig.tight_layout()
-    for ext in ("pdf", "png"):
-        fig.savefig(f"figures/fig_event.{ext}", dpi=200)
+        ax.plot(J, p, color="#d6d6d6", lw=0.6, zorder=1)
+    ax.plot(J, A, color=st.INK, lw=1.3, ls="--", zorder=2)
+    ax.plot(J, mean, color=st.INK, lw=2.0, zorder=3)
+    ax.axvline(0, color=st.INK, lw=0.6, ls=":")
+    st.period_note(ax, 0, "Final vote", y=1.01)
+    st.zero_line(ax)
+    st.end_labels(ax, [(J[-1], mean[-1], f"{mean[-1]:+.1f}", f"Mean of {len(P)}\ncore-cut months", st.INK),
+                       (J[-1], A[-1], f"{A[-1]:+.1f}", "Mean of all months,\n1968-2025", st.INK)], gap=1.6)
+    lo, hi = ax.get_ylim()
+    tk = [v for v in range(int(np.floor(lo)), int(np.ceil(hi)) + 1) if v % 2 == 0]
+    st.unit_ticks(ax, tk, "percentage points", fmt="{:+g}")
+    ax.set_yticklabels([x.get_text().replace("+0", "0") for x in ax.get_yticklabels()])
+    ax.set_xlim(J[0], J[-1])
+    ax.set_xticks([-36, -24, -12, 0, 12])
+    ax.set_xticklabels(["-36", "-24", "-12", "0", "+12 months"])
+    ax.set_xlabel("Months relative to the Bundestag's final vote on a core cut", fontsize=8)
+    st.save(fig, "figures/fig_event")
     open("results/timing_monthly.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("\n".join(L))
 

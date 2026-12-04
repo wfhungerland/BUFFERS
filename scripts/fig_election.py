@@ -32,25 +32,25 @@ def coefs(d, c, y, a, b):
 def main():
     d, _ = xa.build()
     c = ed.cpds()
-    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8})
-    fig, ax = plt.subplots(figsize=(6.3, 2.6))
-    for (lab, y, a, b), col, off in ((("IMF core liberalisation", "imf_core_lib", 1973, 2013), BLUE, -0.08),
-                                     (("OECD index falls", "epl_fall", 1986, 2020), ORANGE, 0.08)):
+    import mw_style as st
+    fig, ax = plt.subplots(figsize=(st.W, 2.7))
+    items = []
+    for (lab, y, a, b), filled, ls, off in ((("IMF core liberalisation", "imf_core_lib", 1973, 2013), True, "-", -0.08),
+                                            (("OECD index falls", "epl_fall", 1986, 2020), False, "--", 0.08)):
         r = coefs(d, c, y, a, b)
         xs = [k + off for k in r]
-        ax.errorbar(xs, [v[0] for v in r.values()], yerr=[v[1] for v in r.values()], fmt="o-", color=col, ms=4, lw=1.2, capsize=2, label=lab)
-    ax.axhline(0, color=INK2, lw=0.6)
-    ax.axvline(0, color=INK2, lw=0.6, ls=":")
-    ax.text(0.08, ax.get_ylim()[1] * 0.85, "election", fontsize=7, color=INK2)
+        ax.errorbar(xs, [v[0] for v in r.values()], yerr=[v[1] for v in r.values()], fmt="o", ls=ls, color=st.INK,
+                    mfc=st.INK if filled else "white", mec=st.INK, ms=4.5, lw=1.1, elinewidth=0.8, capsize=2)
+        items.append(("dot" if filled else "open", lab, st.INK))
+    ax.axvline(0, color=st.INK, lw=0.6, ls=":")
+    st.period_note(ax, 0, "Election", y=1.01)
+    st.zero_line(ax)
     ax.set_xticks([-3, -2, -1, 1, 2, 3])
-    ax.set_xlabel("Years relative to the election (election year omitted; base: year before)")
-    ax.set_ylabel("Change in liberalisation probability\nper point of radical-right gain (pp)")
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(frameon=False, loc="lower left")
-    fig.tight_layout()
-    for ext in ("pdf", "png"):
-        fig.savefig(f"figures/fig_election.{ext}", dpi=200)
-
+    ax.set_xticklabels(["-3", "-2", "-1 (base)", "+1", "+2", "+3 years"])
+    ax.set_xlabel("Years relative to the election (election year omitted)", fontsize=8)
+    ax.set_ylabel("Change in liberalisation probability per point\nof radical-right gain, percentage points", fontsize=8)
+    st.colour_legend(ax, items, y=1.1)
+    st.save(fig, "figures/fig_election")
 
 if __name__ == "__main__":
     main()

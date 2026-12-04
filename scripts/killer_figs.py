@@ -218,4 +218,3 @@ def k1b(paper=False):
 
 
 k1b()
-k1b(paper=True)
