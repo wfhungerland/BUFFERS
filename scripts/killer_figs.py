@@ -172,7 +172,7 @@ for f in (k1, k2, k3, k4):
 
 
 # K1b: one panel, cuts sit on the unemployment line, plain labels
-def k1b():
+def k1b(paper=False):
     from matplotlib.lines import Line2D
     from matplotlib.transforms import blended_transform_factory as btf
     fig, ax = plt.subplots(figsize=(W, 3.6))
@@ -189,16 +189,25 @@ def k1b():
     ax.text(1966, 9.8, "Unemployment rate", color=BLUE, fontsize=8.5, fontweight="bold")
     tr = btf(ax.transData, ax.transAxes)
     ax.text(1966, 1.17, "Until 2003: unemployment climbs", transform=tr, fontsize=8.5, color=INK, fontweight="bold")
-    ax.text(1966, 1.13, "12 years with cuts for people in work,\nmostly right after a rise", transform=tr,
+    ax.text(1966, 1.13, ("12 years with core cuts,\nmostly right after a rise" if paper else
+                         "12 years with cuts for people in work,\nmostly right after a rise"), transform=tr,
             fontsize=8, color=INK2, va="top")
     ax.text(2005, 1.17, "Since 2005: unemployment falls", transform=tr, fontsize=8.5, color=INK, fontweight="bold")
-    ax.text(2005, 1.13, "1 small cut for people in work;\n5 years with cuts to basic income support",
+    ax.text(2005, 1.13, ("1 narrow core cut;\n5 years with cuts to minimum income support" if paper else
+                         "1 small cut for people in work;\n5 years with cuts to basic income support"),
             transform=tr, fontsize=8, color=INK2, va="top")
     h = [Line2D([], [], marker="o", ls="", ms=8, color=ORANGE, mec="white", mew=1.5),
          Line2D([], [], marker="s", ls="", ms=8, color=AQUA, mec="white", mew=1.5)]
-    ax.legend(h, ["Cut for people in work (dismissal protection,\nunemployment benefit, sick pay, short-time work)",
-                  "Cut to basic income support\nfor the long-term unemployed"],
+    labs = (["Core cut (dismissal protection, unemployment\nbenefit, sick pay, short-time work)", "Cut to minimum income support"]
+            if paper else ["Cut for people in work (dismissal protection,\nunemployment benefit, sick pay, short-time work)",
+                           "Cut to basic income support\nfor the long-term unemployed"])
+    ax.legend(h, labs,
               loc="upper left", bbox_to_anchor=(0, -0.1), ncol=2, fontsize=7.5, handletextpad=0.4, columnspacing=1.5)
+    if paper:
+        fig.savefig("latex/figures/fig1_timeline.pdf", bbox_inches="tight")
+        fig.savefig("latex/figures/fig1_timeline.png", dpi=200, bbox_inches="tight", facecolor="white")
+        plt.close(fig)
+        return
     fig.text(0.0, 1.16, "When unemployment rose, Germany cut workers' protections.", fontsize=11, fontweight="bold",
              color=INK, ha="left", va="bottom")
     fig.text(0.0, 1.10, "Once unemployment was defeated, those cuts stopped.", fontsize=11, fontweight="bold",
@@ -209,3 +218,4 @@ def k1b():
 
 
 k1b()
+k1b(paper=True)

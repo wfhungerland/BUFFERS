@@ -1,6 +1,6 @@
 """Figures for the paper, version 5 (PDF for LaTeX, PNG for preview).
 
-fig1_timeline: registered unemployment rate in Germany 1965-2025 with the years of enacted core cuts.
+fig1_timeline_bars: earlier version of figure 1 (no longer in the paper; figure 1 now comes from scripts/killer_figs.py).
 fig2_oecd: share of country-years with a core liberalisation, by the rise in unemployment over three years (21 OECD countries).
 fig3_salience: unemployment named as a top problem against the unemployment rate, 1986-2024.
 fig4_judgements: own and national economic situation, net balance, 1977-2024.
@@ -64,7 +64,7 @@ def fig1():
     h = [Line2D([0], [0], color=BLUE, lw=1.8)] + [Line2D([0], [0], color=ORANGE, lw=widths[k], alpha=0.75) for k in (1, 2, 3)]
     ax.legend(h, ["Unemployment rate", "Core cut: minor", "moderate", "major"], loc="upper left", ncol=4, fontsize=7.5,
               bbox_to_anchor=(0, -0.12), handlelength=1.8, columnspacing=1.2)
-    save(fig, "fig1_timeline")
+    save(fig, "fig1_timeline_bars")
 
 
 def fig2():
