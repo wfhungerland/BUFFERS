@@ -44,7 +44,7 @@ bash run_all.sh
 | 3 | `reform_controls.py` | Political controls (appendix B) |
 | 4 | `revisions.py` | Fund balance, placebo, window choice, share explained, OECD programme countries |
 | 5 | `timing_monthly.py` and `timing_monthly.py extras` | Figure 2, monthly model, bootstrap interval |
-| 6 | `xc_analysis.py`, `saturation.py` | Table 3, figure 3, section 8 |
+| 6 | `xc_analysis.py`, `xc_defeat.py`, `saturation.py` | Table 3, figure 3, appendix table on the defeat of unemployment, section 8 |
 | 7 | `politbarometer.py`, `insider_fear.py` (need GESIS file) | Figures 4–5, insider test |
 | 8 | `plenum_attention.py`, `plenum_topics.py`, `plenum_breaks.py`, `plenum_kwic.py` (need CPP-BT) | Figure 6, appendix C |
 | 9 | `figures_mw.py` | All other figures (black and white, style in `mw_style.py`) |
