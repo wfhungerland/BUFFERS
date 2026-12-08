@@ -92,6 +92,12 @@ Interaction with euro membership (all 21 countries): 2.0 (0.9) for IMF core libe
 
 \paragraph{Defeat of unemployment across the OECD.} Table~\ref{tab:defeat} tests whether cuts became rarer after 2005 where unemployment fell most.
 The fall is the change in a country's mean unemployment rate from 1995--2004 to 2015--19; Germany, Finland, Canada, the United Kingdom and Japan fell by 1.5 points or more.
+With a wild-cluster bootstrap (Rademacher weights, restricted, 1,999 draws), none of the interactions in the upper panel is significant; for the OECD index with all 21 countries $p=0.32$.
+
+\paragraph{Unemployment peaks.} A peak is a year in which unemployment is at its highest within three years either side, at least 2 points above its minimum of the previous five years and followed by a fall of at least 1.5 points within four years; 47 peaks in the 21 countries qualify.
+In models with country and year fixed effects, liberalisations are more frequent in the four years up to the peak than outside the windows: by 4.9 percentage points for the IMF indicator (s.e. 1.9), 5.7 for falls of the replacement rate (2.8) and 5.2 for falls of the OECD index (3.2).
+In the five years after the peak the differences are 0.2, 2.1 and 0.3 points (s.e. 1.8, 4.6 and 2.0).
+After peaks followed by a fall of at least 3 points within six years, liberalisations are not rarer than after other peaks (5.1, 2.3 and 2.2 points, s.e. 3.2, 5.0 and 3.1).
 
 \begin{table}[h]
 \centering
@@ -209,7 +215,7 @@ The term \emph{Kündigungsschutz} (dismissal protection), a central theme in 200
 Candidate & Evidence & Verdict \\
 \midrule
 Low unemployment & Expected core-cut months 6.6 instead of 9.4; one observed & About a third \\
-Fund reserves & Federal budget covered 91\,\% of the fund's deficits in 1975--2005, 40\,\% in 2006--25 & Consistent, not testable \\
+Fund reserves & Federal money covered 91\,\% of the fund's deficits in 1975--2005, 40\,\% in 2006--25; core cut after 10 of 23 years with federally covered deficits before 2005, none of 9 since & Does not account for the shortfall \\
 Saturation of benefits & Benefit duration 52 weeks, OECD median 80; overall generosity above the median & Duration only, untested \\
 Radical-right parties & After elections: $-0.8$ to $-1.0$ pp per point of gain, no pre-trend; IMF estimate halves when allowing for reversion, OECD index holds; clearest for employment protection, none for pension or sick-pay cuts; German share 4.7\,\% (2013) to 20.8\,\% (2025) & Supported for dismissal protection; in Germany a few tenths of a cut year after 2015 \\
 Bargaining coverage & OECD panel: response to rising unemployment halves from 85 to 55\,\% coverage; German coverage 85\,\% (1990), 65\,\% (2005), 54\,\% (2018) & OECD index only; does not explain the German shortfall \\
@@ -223,14 +229,17 @@ Coordinated-market equilibrium & Post-2005 weakening no stronger in coordinated 
 Trade compensation & OECD panel: $-3.4$ pp (IMF) and $-1.8$ pp (OECD index) per point of 3-year rise in the China import share; instrument weak; German net imports from China fell after 2008 & Open: association, not identified \\
 \bottomrule
 \end{tabular}
-\tablenote{pp: percentage points of the annual probability. Fund reserves and saturation are conjectures; all other candidates are tested with these data; change of target is not among the ten primary tests in table~\ref{tab:tests}. Sources: own coding; Federal Employment Agency; \citet{comtrade2026}; \citet{bwl2025}; \citet{cwep2022}; \citet{duval2018}; OECD; \citet{cpds2022}; \citet{oecdvac2026}. Details in the paragraphs below.}
+\tablenote{pp: percentage points of the annual probability. Saturation is a conjecture; all other candidates are tested with these data; change of target is not among the ten primary tests in table~\ref{tab:tests}. Sources: own coding; Federal Employment Agency; \citet{comtrade2026}; \citet{bwl2025}; \citet{cwep2022}; \citet{duval2018}; OECD; \citet{cpds2022}; \citet{oecdvac2026}. Details in the paragraphs below.}
 \end{table}
 
-\paragraph{Fund reserves and benefit duration.} Two conjectures fit the German case but cannot be tested.
-Up to 2005 federal money covered 91 percent of the insurance fund's deficits; afterwards the fund built reserves, 25.8 billion euros by 2019, and federal money covered 40 percent of the deficits of 2006--25.
+\paragraph{Fund reserves and benefit duration.} Up to 2005 federal money covered 91 percent of the insurance fund's deficits; afterwards the fund built reserves, 25.8 billion euros by 2019, and federal money covered 40 percent of the deficits of 2006--25.
+If reserves had replaced the federal budget as the buffer, cuts should still follow the years in which federal money flowed.
+They did not.
+Counting a year as federally covered if the fund ran a deficit and received federal money in one of the two previous years, a core cut followed 10 of 23 such years before 2005 and none of the 9 such years since (2005--07, 2011--12, 2021--23 and 2026).
+After deficits covered only by reserves, cuts followed in 1 of 15 years, most of them before 1975, when deficits were small.
 In 2025 the fund used up its remaining reserve and took a federal loan (paragraph ``Fund deficits'' below), and no core cut followed by November 2026.
 A reserve turns the fiscal trigger into a lagged one; a broader measure of fiscal space, the long-term interest rate minus nominal growth, does not predict cuts.
-Benefit duration, in turn, had little left to cut: in 2019 a 40-year-old received unemployment benefit for 52 weeks, as in 1985, while the OECD median had risen from 52 to 80 weeks.
+Benefit duration, in turn, may have had little left to cut, a conjecture that cannot be tested: in 2019 a 40-year-old received unemployment benefit for 52 weeks, as in 1985, while the OECD median had risen from 52 to 80 weeks.
 
 \paragraph{Bargaining coverage and employers' demands.} Collective-bargaining coverage fell from 85 percent of employees in 1990 to 65 percent in 2005 and 54 percent in 2018 \citep{cpds2022,ictwss2025}, and half of all employees now work in establishments without any collective agreement \citep{iab2026}.
 In the OECD panel, rising unemployment is followed by falls of the protection index mainly where coverage is high, but this does not explain the German shortfall: most of the fall in coverage came before 2005, the interaction is not robust for the IMF indicator, and lower coverage also goes with more liberalisation overall.

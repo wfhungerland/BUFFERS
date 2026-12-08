@@ -44,14 +44,14 @@ bash run_all.sh
 | 3 | `reform_controls.py` | Political controls (appendix B) |
 | 4 | `revisions.py` | Fund balance, placebo, window choice, share explained, OECD programme countries |
 | 5 | `timing_monthly.py` and `timing_monthly.py extras` | Figure 2, monthly model, bootstrap interval |
-| 6 | `xc_analysis.py`, `xc_defeat.py`, `saturation.py` | Table 3, figure 3, appendix table on the defeat of unemployment, section 8 |
+| 6 | `xc_analysis.py`, `xc_defeat.py`, `saturation.py`, `review_round7.py` | Table 3, figure 3, appendix table on the defeat of unemployment, unemployment peaks, wild bootstrap, leave-one-cluster-out, fund financing, section 8 |
 | 7 | `politbarometer.py`, `insider_fear.py` (need GESIS file) | Figures 4–5, insider test |
 | 8 | `plenum_attention.py`, `plenum_topics.py`, `plenum_breaks.py`, `plenum_kwic.py` (need CPP-BT) | Figure 6, appendix C |
 | 9 | `figures_mw.py` | All other figures (black and white, style in `mw_style.py`) |
 | 10 | `fetch_comtrade.py` (optional, refreshes `coding/china_imports.csv`), `fetch_comtrade_hs2.py` (HS chapters, World Bank GDP), `trade_tests.py`, `trade_iv.py`, `kkk_round3.py`, `kkk_round4.py`, `kkk_round5.py`, `kkk_round6.py` | Trade channel, reversion checks, table of primary tests |
 | 11 | `human_check.py score` | Agreement with the blind human coder (once the sheet is filled in) |
 
-Then build the paper: `cd latex && pdflatex wp && bibtex wp && pdflatex wp && pdflatex wp`.
+Then build the paper: `cd latex && pdflatex ejpe && bibtex ejpe && pdflatex ejpe && pdflatex ejpe`.
 
 ## 4. Use of AI tools
 

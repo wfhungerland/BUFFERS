@@ -1,0 +1,58 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\title{Forward test, Germany 2026--2028\\[0.3em]\large Registered before the outcome is known}
+\author{Wolf-Fabian Hungerland\\\small w.f.hungerland@gmail.com}
+\date{8 December 2026}
+\begin{document}
+\maketitle
+
+\section*{Purpose}
+This note fixes, before the outcome is known, how laws passed by the Bundestag in 2026--2028 will be read against the argument of the paper ``The defeated enemy: Unemployment and cuts to labour protection in Germany, 1968--2026''.
+The argument is that the Bundestag cut core labour-market protection when unemployment had been rising, and that this trigger has rarely fired since 2005 because unemployment stopped rising.
+The note is deposited on Zenodo, and its DOI is cited in the paper.
+Nothing in it will be changed after deposit; any later deviation will be reported as such.
+
+\section*{Definitions}
+Core protection means dismissal protection, unemployment-insurance benefits, sick pay and short-time work.
+A core cut is a federal law, dated by the final Bundestag vote, that reduces one of these four, coded with the rules and codebook of the paper (\texttt{coding/reform\_coding\_v3.yaml}, appendix A).
+The rise in unemployment is the change in the annual registered unemployment rate (dependent civilian labour force, Federal Employment Agency) over the three years up to and including the year of the vote.
+The baseline is 6.8 percent in 2025.
+
+\section*{Rules}
+\begin{enumerate}
+\item Against the argument: a core cut that affects more than one in ten employees or all unemployment-benefit claimants, passed without a rise in unemployment of at least one point over three years.
+\item Against the trigger still working: a rise in unemployment of two points or more without any core cut within the following three years.
+\item Neither rule fires: the period is consistent with the argument, but on its own it is weak evidence for it.
+\end{enumerate}
+Applied to 1968--2025, rule 1 flags two cases: Hartz I in 2002 (abolition of benefit uprating after unemployment had fallen by 0.9 points) and the benefit-duration cut of 2003 (after a rise of 0.9 points, from a level of 11 percent).
+
+\section*{A known pending case}
+The labour-law package adopted by the federal cabinet on 18 November 2026 would let employers dismiss, against severance, employees earning more than 1.75 times the pension contribution ceiling, about 177,000 euros a year.
+It affects far fewer than one in ten employees.
+If passed, it is a core cut but does not meet the size condition of rule 1, so it counts at most as a weak counter-example.
+Any later amendment that widens it to more than one in ten employees falls under rule 1.
+
+\section*{Expectations}
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+& \multicolumn{2}{c}{Probability of at least one core-cut year, 2026--2028}\\
+\cmidrule(lr){2-3}
+Model & Unemployment stays at 2025 level & Unemployment rises by three points\\
+\midrule
+Pre-2005 rule (annual logit, 1968--2004) & 0.6 & 0.8\\
+With the post-2005 shift & 0.2 & 0.4\\
+\bottomrule
+\end{tabular}
+\end{center}
+The probabilities come from the annual Firth logit of the paper (table 2) and are given for orientation; the test is rules 1 and 2.
+
+\section*{Evaluation}
+The author will code all federal laws passed in 2026--2028 with the paper's codebook by 30 June 2029 and report the outcome of rules 1 and 2, with the unemployment data then published, in the paper's replication repository.
+\end{document}
